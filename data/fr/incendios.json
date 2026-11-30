@@ -64913,7 +64913,7 @@
    "effis_ha": 52,
    "perimetro": {
     "clave": "v2|1|9e092aecb41e",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-20T20:17Z",
     "definitivo": true,
     "ha": 48.5,
@@ -65632,7 +65632,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|1a2f232100a2",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.6,
@@ -66134,7 +66134,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|8f3a681588e0",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": true,
     "ha": 1.5,
@@ -66689,7 +66689,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|58eb2bfc5b97",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": false,
     "ha": 14.8,
@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|3b42939c7987",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-29T17:50Z",
     "definitivo": false,
     "ha": 0.0,
@@ -67587,7 +67587,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|3b42939c7987",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-29T17:50Z",
     "definitivo": false,
     "ha": 0.0,
@@ -67677,7 +67677,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4f68fc840260",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-20T20:17Z",
     "definitivo": false,
     "ha": 3.6,
@@ -67858,7 +67858,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|012ded364b30",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-21T17:31Z",
     "definitivo": true,
     "ha": 0.4,
@@ -68007,7 +68007,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|ceba59e80f53",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-23T21:23Z",
     "definitivo": false,
     "ha": 1.1,
@@ -68151,7 +68151,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|d15e5f932993",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "ha": 0.4,
@@ -68464,7 +68464,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69672,7 +69672,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74661,7 +74661,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74988,7 +74988,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|afd534a104f1",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-22T19:39Z",
     "definitivo": false,
     "sin_imagen": true
@@ -75198,7 +75198,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75516,7 +75516,7 @@
     "comunidad": "Pays de la Loire"
    },
    "lugar_focos": 2,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -75586,12 +75586,12 @@
     "comunidad": "Provence-Alpes-Côte d'Azur"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|503cfaae665e",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-29T17:50Z",
     "definitivo": false,
     "sin_imagen": true
@@ -75656,7 +75656,7 @@
     "comunidad": "Occitanie"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -75857,7 +75857,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -75972,7 +75972,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|503cfaae665e",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-29T17:50Z",
     "definitivo": false,
     "ha": 0.0,
@@ -76346,7 +76346,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76552,7 +76552,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76785,7 +76785,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|fcfc5fa6817a",
-    "revisado": "2026-11-30T08:26Z",
+    "revisado": "2026-11-30T22:33Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77104,9 +77104,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|e701acc7336a",
-    "revisado": "2026-11-30T08:26Z",
-    "calculado": "2026-11-28T10:26Z",
+    "clave": "v2|1|e2f582fa42c2",
+    "revisado": "2026-11-30T22:33Z",
+    "calculado": "2026-11-30T22:33Z",
     "definitivo": false,
     "sin_imagen": true
    }
@@ -77378,7 +77378,133 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261130-002",
+   "primera": "2026-11-30T12:40Z",
+   "ultima": "2026-11-30T12:40Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 5.8,
+   "frp_total": 5.8,
+   "ha_focos": 14.0,
+   "centro": [
+    2.19436,
+    43.22708
+   ],
+   "bbox": [
+    2.19196,
+    43.22545,
+    2.19676,
+    43.22871
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.19676,
+       43.22545
+      ],
+      [
+       2.19676,
+       43.22871
+      ],
+      [
+       2.19196,
+       43.22871
+      ],
+      [
+       2.19196,
+       43.22545
+      ],
+      [
+       2.19676,
+       43.22545
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Arzens",
+    "insee": "11018",
+    "provincia": "Aude",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261130-003",
+   "primera": "2026-11-30T12:40Z",
+   "ultima": "2026-11-30T12:40Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 2.4,
+   "frp_total": 2.4,
+   "ha_focos": 13.7,
+   "centro": [
+    2.91099,
+    43.29997
+   ],
+   "bbox": [
+    2.90864,
+    43.29834,
+    2.91334,
+    43.3016
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.91334,
+       43.29834
+      ],
+      [
+       2.91334,
+       43.3016
+      ],
+      [
+       2.90864,
+       43.3016
+      ],
+      [
+       2.90864,
+       43.29834
+      ],
+      [
+       2.91334,
+       43.29834
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Argeliers",
+    "insee": "11012",
+    "provincia": "Aude",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-11-30T08:26Z"
+ "actualizado": "2026-11-30T22:33Z"
 }
