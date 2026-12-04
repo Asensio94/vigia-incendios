@@ -65632,7 +65632,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|1a2f232100a2",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.6,
@@ -66134,7 +66134,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|8f3a681588e0",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": true,
     "ha": 1.5,
@@ -66689,7 +66689,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|58eb2bfc5b97",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": false,
     "ha": 14.8,
@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|6275166c2a6c",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -67610,7 +67610,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6275166c2a6c",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -67723,7 +67723,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4f68fc840260",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-20T20:17Z",
     "definitivo": false,
     "ha": 3.6,
@@ -67904,7 +67904,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|012ded364b30",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-21T17:31Z",
     "definitivo": true,
     "ha": 0.4,
@@ -68053,7 +68053,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|ceba59e80f53",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-23T21:23Z",
     "definitivo": false,
     "ha": 1.1,
@@ -68197,7 +68197,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4215ae5c789c",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 0.0,
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|0f4a858ca3bb",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": false,
     "sin_imagen": true
@@ -75193,7 +75193,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75585,29 +75585,30 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|43840fcf0126",
-    "revisado": "2026-12-04T08:36Z",
-    "calculado": "2026-12-03T13:24Z",
+    "clave": "v2|1|045aa57da07a",
+    "revisado": "2026-12-04T17:58Z",
+    "calculado": "2026-12-04T17:58Z",
     "definitivo": false,
-    "ha": 0.7,
+    "ha": 1.0,
     "severidad": {
-     "baja": 0.7,
+     "baja": 0.9,
      "moderada": 0.0,
      "alta": 0.0
     },
     "imagenes": [
-     "2026-12-02"
+     "2026-12-02",
+     "2026-12-04"
     ],
     "fecha_antes": "2026-11-02",
     "fecha_despues": "2026-12-02",
-    "una_imagen": 1.0,
+    "una_imagen": 0.12,
     "cobertura": 0.99,
     "natura": [
      {
       "codigo": "FR9301596",
       "nombre": "Marais de la vallée des Baux et marais d'Arles",
       "tipo": "ZSC",
-      "ha": 0.6
+      "ha": 0.9
      }
     ],
     "geometry": {
@@ -75680,14 +75681,6 @@
       [
        [
         [
-         4.69305,
-         43.6832
-        ],
-        [
-         4.6938,
-         43.68319
-        ],
-        [
          4.69379,
          43.68301
         ],
@@ -75700,8 +75693,12 @@
          43.68356
         ],
         [
-         4.69305,
-         43.6832
+         4.69381,
+         43.68355
+        ],
+        [
+         4.69379,
+         43.68301
         ]
        ]
       ]
@@ -75969,7 +75966,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76083,9 +76080,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|4|43840fcf0126",
-    "revisado": "2026-12-04T08:36Z",
-    "calculado": "2026-12-03T13:24Z",
+    "clave": "v2|4|045aa57da07a",
+    "revisado": "2026-12-04T17:58Z",
+    "calculado": "2026-12-04T17:58Z",
     "definitivo": false,
     "ha": 0.0,
     "severidad": {
@@ -76095,12 +76092,13 @@
     },
     "imagenes": [
      "2026-11-29",
-     "2026-12-02"
+     "2026-12-02",
+     "2026-12-04"
     ],
     "fecha_antes": "2026-11-22",
-    "fecha_despues": "2026-12-02",
+    "fecha_despues": "2026-12-04",
     "una_imagen": 0.0,
-    "cobertura": 0.57,
+    "cobertura": 0.58,
     "natura": [],
     "geometry": null
    },
@@ -76305,7 +76303,7 @@
     "comunidad": "Nouvelle-Aquitaine"
    },
    "lugar_focos": 2,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -76368,7 +76366,7 @@
     "comunidad": "Occitanie"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -76458,7 +76456,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76664,7 +76662,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76897,7 +76895,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b6e7736d40e1",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77218,7 +77216,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|e2f582fa42c2",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": false,
     "sin_imagen": true
@@ -77748,7 +77746,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|3a6d43f8529e",
-    "revisado": "2026-12-04T08:36Z",
+    "revisado": "2026-12-04T17:58Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": false,
     "sin_imagen": true
@@ -78070,7 +78068,7 @@
     "comunidad": "Nouvelle-Aquitaine"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -78154,5 +78152,5 @@
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-04T08:36Z"
+ "actualizado": "2026-12-04T17:58Z"
 }
