@@ -55286,6 +55286,18 @@
    "estado": "inactivo",
    "effis": [
     {
+     "id": 871334,
+     "firedate": "2026-11-03T11:46Z",
+     "area_ha": 0,
+     "actualizado": "2026-11-09"
+    },
+    {
+     "id": 871333,
+     "firedate": "2026-11-03T11:46Z",
+     "area_ha": 1,
+     "actualizado": "2026-11-09"
+    },
+    {
      "id": 871330,
      "firedate": "2026-11-03T11:46Z",
      "area_ha": 4,
@@ -55301,18 +55313,6 @@
      "id": 871331,
      "firedate": "2026-11-03T11:46Z",
      "area_ha": 2,
-     "actualizado": "2026-11-09"
-    },
-    {
-     "id": 871334,
-     "firedate": "2026-11-03T11:46Z",
-     "area_ha": 0,
-     "actualizado": "2026-11-09"
-    },
-    {
-     "id": 871333,
-     "firedate": "2026-11-03T11:46Z",
-     "area_ha": 1,
      "actualizado": "2026-11-09"
     }
    ],
@@ -65632,7 +65632,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|1a2f232100a2",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.6,
@@ -66134,7 +66134,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|8f3a681588e0",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": true,
     "ha": 1.5,
@@ -66689,7 +66689,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|58eb2bfc5b97",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-24T17:43Z",
     "definitivo": false,
     "ha": 14.8,
@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|6275166c2a6c",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -67610,7 +67610,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6275166c2a6c",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -67723,7 +67723,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4f68fc840260",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-20T20:17Z",
     "definitivo": false,
     "ha": 3.6,
@@ -67904,7 +67904,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|012ded364b30",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-21T17:31Z",
     "definitivo": true,
     "ha": 0.4,
@@ -68053,7 +68053,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|ceba59e80f53",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-23T21:23Z",
     "definitivo": false,
     "ha": 1.1,
@@ -68196,77 +68196,26 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|d15e5f932993",
-    "revisado": "2026-12-03T13:24Z",
-    "calculado": "2026-11-28T18:57Z",
+    "clave": "v2|1|4215ae5c789c",
+    "revisado": "2026-12-04T08:36Z",
+    "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
-    "ha": 0.4,
+    "ha": 0.0,
     "severidad": {
-     "baja": 0.1,
-     "moderada": 0.2,
-     "alta": 0.2
+     "baja": 0.0,
+     "moderada": 0.0,
+     "alta": 0.0
     },
     "imagenes": [
-     "2026-11-28"
+     "2026-11-28",
+     "2026-12-03"
     ],
     "fecha_antes": "2026-10-14",
-    "fecha_despues": "2026-11-28",
-    "una_imagen": 1.0,
+    "fecha_despues": "2026-12-03",
+    "una_imagen": 0.0,
     "cobertura": 1.0,
     "natura": [],
-    "geometry": {
-     "type": "MultiPolygon",
-     "coordinates": [
-      [
-       [
-        [
-         -1.51217,
-         43.53173
-        ],
-        [
-         -1.51193,
-         43.53154
-        ],
-        [
-         -1.51218,
-         43.53155
-        ],
-        [
-         -1.51217,
-         43.53173
-        ]
-       ]
-      ],
-      [
-       [
-        [
-         -1.51335,
-         43.53408
-        ],
-        [
-         -1.51337,
-         43.53336
-        ],
-        [
-         -1.51412,
-         43.53319
-        ],
-        [
-         -1.5141,
-         43.53373
-        ],
-        [
-         -1.51361,
-         43.53373
-        ],
-        [
-         -1.51335,
-         43.53408
-        ]
-       ]
-      ]
-     ]
-    }
+    "geometry": null
    }
   },
   {
@@ -68510,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69718,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74707,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -75034,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|0f4a858ca3bb",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": false,
     "sin_imagen": true
@@ -75244,7 +75193,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75637,7 +75586,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|43840fcf0126",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": false,
     "ha": 0.7,
@@ -76020,7 +75969,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76135,7 +76084,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|43840fcf0126",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": false,
     "ha": 0.0,
@@ -76509,7 +76458,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76715,7 +76664,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76947,9 +76896,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|3|fcfc5fa6817a",
-    "revisado": "2026-12-03T13:24Z",
-    "calculado": "2026-11-28T18:57Z",
+    "clave": "v2|3|b6e7736d40e1",
+    "revisado": "2026-12-04T08:36Z",
+    "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
     "severidad": {
@@ -76958,7 +76907,8 @@
      "alta": 0.5
     },
     "imagenes": [
-     "2026-11-28"
+     "2026-11-28",
+     "2026-12-03"
     ],
     "fecha_antes": "2026-11-27",
     "fecha_despues": "2026-11-28",
@@ -77268,7 +77218,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|e2f582fa42c2",
-    "revisado": "2026-12-03T13:24Z",
+    "revisado": "2026-12-04T08:36Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": false,
     "sin_imagen": true
@@ -77777,6 +77727,32 @@
      ]
     ]
    },
+   "natura": [
+    {
+     "codigo": "FR7312007",
+     "nombre": "Gorges de la Dourbie et causses avoisinants",
+     "tipo": "ZPS",
+     "ha": 86.5
+    }
+   ],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Trèves",
+    "insee": "30332",
+    "provincia": "Gard",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 4,
+   "estado": "reciente",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|3a6d43f8529e",
+    "revisado": "2026-12-04T08:36Z",
+    "calculado": "2026-12-03T13:24Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 41.3,
    "steps": 2,
    "front_km": 1.36,
@@ -77910,32 +77886,6 @@
       ]
      ]
     ]
-   },
-   "natura": [
-    {
-     "codigo": "FR7312007",
-     "nombre": "Gorges de la Dourbie et causses avoisinants",
-     "tipo": "ZPS",
-     "ha": 86.5
-    }
-   ],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Trèves",
-    "insee": "30332",
-    "provincia": "Gard",
-    "comunidad": "Occitanie"
-   },
-   "lugar_focos": 4,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|4|3a6d43f8529e",
-    "revisado": "2026-12-03T13:24Z",
-    "calculado": "2026-12-03T13:24Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -78060,7 +78010,149 @@
    "estado": "reciente",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261203-001",
+   "primera": "2026-12-03T12:40Z",
+   "ultima": "2026-12-03T12:40Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 2.0,
+   "frp_total": 2.0,
+   "ha_focos": 17.9,
+   "centro": [
+    -0.06115,
+    44.79435
+   ],
+   "bbox": [
+    -0.06406,
+    44.79259,
+    -0.05824,
+    44.79611
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.05824,
+       44.79259
+      ],
+      [
+       -0.05824,
+       44.79611
+      ],
+      [
+       -0.06406,
+       44.79611
+      ],
+      [
+       -0.06406,
+       44.79259
+      ],
+      [
+       -0.05824,
+       44.79259
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Bossugan",
+    "insee": "33064",
+    "provincia": "Gironde",
+    "comunidad": "Nouvelle-Aquitaine"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261204-001",
+   "primera": "2026-12-04T00:56Z",
+   "ultima": "2026-12-04T00:56Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 5.0,
+   "frp_total": 7.4,
+   "ha_focos": 36.3,
+   "centro": [
+    5.00545,
+    43.38018
+   ],
+   "bbox": [
+    5.00196,
+    43.37654,
+    5.00894,
+    43.38383
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.00894,
+       43.38178
+      ],
+      [
+       5.00894,
+       43.37654
+      ],
+      [
+       5.0045,
+       43.37654
+      ],
+      [
+       5.0045,
+       43.37859
+      ],
+      [
+       5.00196,
+       43.37859
+      ],
+      [
+       5.00196,
+       43.38383
+      ],
+      [
+       5.0064,
+       43.38383
+      ],
+      [
+       5.0064,
+       43.38178
+      ],
+      [
+       5.00894,
+       43.38178
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Martigues",
+    "insee": "13056",
+    "provincia": "Bouches-du-Rhône",
+    "comunidad": "Provence-Alpes-Côte d'Azur"
+   },
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-03T13:24Z"
+ "actualizado": "2026-12-04T08:36Z"
 }
