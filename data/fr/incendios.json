@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|6275166c2a6c",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -68197,7 +68197,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4215ae5c789c",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 0.0,
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|9a5136510208",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -75208,7 +75208,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75601,7 +75601,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|53792dd8cda9",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 1.0,
@@ -75981,7 +75981,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76096,7 +76096,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|53792dd8cda9",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -76471,7 +76471,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76677,7 +76677,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76910,7 +76910,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b6e7736d40e1",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77231,7 +77231,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|2ac4485d8397",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-05T17:58Z",
     "definitivo": false,
     "ha": 0.0,
@@ -77776,7 +77776,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|0b9b14b23974",
-    "revisado": "2026-12-06T17:08Z",
+    "revisado": "2026-12-06T23:22Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 745.0,
@@ -82234,5 +82234,5 @@
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-06T17:08Z"
+ "actualizado": "2026-12-06T23:22Z"
 }
