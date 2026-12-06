@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|6275166c2a6c",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -68197,7 +68197,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4215ae5c789c",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 0.0,
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|9a5136510208",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -75208,7 +75208,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75601,7 +75601,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|53792dd8cda9",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 1.0,
@@ -75981,7 +75981,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76096,7 +76096,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|53792dd8cda9",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -76471,7 +76471,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76677,7 +76677,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76910,7 +76910,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b6e7736d40e1",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77231,7 +77231,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|2ac4485d8397",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-05T17:58Z",
     "definitivo": false,
     "ha": 0.0,
@@ -77776,7 +77776,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|0b9b14b23974",
-    "revisado": "2026-12-06T07:31Z",
+    "revisado": "2026-12-06T17:08Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 745.0,
@@ -82089,32 +82089,33 @@
     "comunidad": "Corse"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
   {
    "id": "FR-IN-20261206-001",
    "primera": "2026-12-06T01:00Z",
-   "ultima": "2026-12-06T01:00Z",
-   "n_focos": 1,
-   "n_viirs": 1,
-   "pasadas": 1,
+   "ultima": "2026-12-06T11:46Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 2,
    "satelites": [
+    "NOAA-20",
     "NOAA-21"
    ],
-   "frp_max": 1.0,
-   "frp_total": 1.0,
-   "ha_focos": 26.0,
+   "frp_max": 4.7,
+   "frp_total": 5.7,
+   "ha_focos": 40.0,
    "centro": [
-    5.95632,
-    49.50272
+    5.95802,
+    49.5031
    ],
    "bbox": [
     5.95272,
     49.50046,
-    5.95992,
-    49.50498
+    5.96332,
+    49.50565
    ],
    "geometry": {
     "type": "Polygon",
@@ -82125,16 +82126,32 @@
        49.50046
       ],
       [
-       5.95992,
-       49.50498
-      ],
-      [
-       5.95272,
-       49.50498
-      ],
-      [
        5.95272,
        49.50046
+      ],
+      [
+       5.95272,
+       49.50498
+      ],
+      [
+       5.95626,
+       49.50498
+      ],
+      [
+       5.95626,
+       49.50565
+      ],
+      [
+       5.96332,
+       49.50565
+      ],
+      [
+       5.96332,
+       49.50121
+      ],
+      [
+       5.95992,
+       49.50121
       ],
       [
        5.95992,
@@ -82148,11 +82165,74 @@
     "artificial": 1.0
    },
    "lugar": null,
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261206-002",
+   "primera": "2026-12-06T12:25Z",
+   "ultima": "2026-12-06T12:25Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 2.4,
+   "frp_total": 2.4,
+   "ha_focos": 16.3,
+   "centro": [
+    3.00451,
+    43.27057
+   ],
+   "bbox": [
+    3.00186,
+    43.26885,
+    3.00716,
+    43.27229
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.00716,
+       43.26885
+      ],
+      [
+       3.00716,
+       43.27229
+      ],
+      [
+       3.00186,
+       43.27229
+      ],
+      [
+       3.00186,
+       43.26885
+      ],
+      [
+       3.00716,
+       43.26885
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Cuxac-d'Aude",
+    "insee": "11116",
+    "provincia": "Aude",
+    "comunidad": "Occitanie"
+   },
    "lugar_focos": 1,
    "estado": "activo",
    "effis": [],
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-06T07:31Z"
+ "actualizado": "2026-12-06T17:08Z"
 }
