@@ -67357,7 +67357,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|6275166c2a6c",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-03T13:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -68197,7 +68197,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4215ae5c789c",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 0.0,
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|9a5136510208",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -75208,7 +75208,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75601,7 +75601,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|53792dd8cda9",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 1.0,
@@ -75981,7 +75981,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76096,7 +76096,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|53792dd8cda9",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -76471,7 +76471,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76677,7 +76677,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76910,7 +76910,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b6e7736d40e1",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77231,7 +77231,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|2ac4485d8397",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-05T17:58Z",
     "definitivo": false,
     "ha": 0.0,
@@ -77516,7 +77516,7 @@
     "comunidad": "Hauts-de-France"
    },
    "lugar_focos": 2,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -77776,7 +77776,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|0b9b14b23974",
-    "revisado": "2026-12-06T23:22Z",
+    "revisado": "2026-12-07T08:09Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": false,
     "ha": 745.0,
@@ -82096,17 +82096,17 @@
   {
    "id": "FR-IN-20261206-001",
    "primera": "2026-12-06T01:00Z",
-   "ultima": "2026-12-06T11:46Z",
-   "n_focos": 2,
-   "n_viirs": 2,
-   "pasadas": 2,
+   "ultima": "2026-12-07T01:41Z",
+   "n_focos": 3,
+   "n_viirs": 3,
+   "pasadas": 3,
    "satelites": [
     "NOAA-20",
     "NOAA-21"
    ],
    "frp_max": 4.7,
-   "frp_total": 5.7,
-   "ha_focos": 40.0,
+   "frp_total": 7.3,
+   "ha_focos": 44.1,
    "centro": [
     5.95802,
     49.5031
@@ -82115,7 +82115,7 @@
     5.95272,
     49.50046,
     5.96332,
-    49.50565
+    49.50631
    ],
    "geometry": {
     "type": "Polygon",
@@ -82134,11 +82134,19 @@
        49.50498
       ],
       [
-       5.95626,
+       5.95427,
        49.50498
       ],
       [
-       5.95626,
+       5.95427,
+       49.50631
+      ],
+      [
+       5.95995,
+       49.50631
+      ],
+      [
+       5.95995,
        49.50565
       ],
       [
@@ -82165,10 +82173,147 @@
     "artificial": 1.0
    },
    "lugar": null,
-   "lugar_focos": 2,
+   "lugar_focos": 3,
    "estado": "activo",
    "effis": [],
-   "effis_ha": null
+   "effis_ha": null,
+   "perimeter_ha": 14.8,
+   "steps": 3,
+   "front_km": 1.45,
+   "front_t": "2026-12-07T01:41Z",
+   "max_growth_ha_h": 0.6,
+   "progression": [
+    {
+     "t": "2026-12-06T01:00Z",
+     "ha": 5.0,
+     "pixels": 1,
+     "frp": 1.0,
+     "front_km": 0.8
+    },
+    {
+     "t": "2026-12-06T11:46Z",
+     "ha": 11.2,
+     "pixels": 1,
+     "frp": 4.7,
+     "front_km": 1.31,
+     "growth_ha_h": 0.6
+    },
+    {
+     "t": "2026-12-07T01:41Z",
+     "ha": 14.8,
+     "pixels": 1,
+     "frp": 1.6,
+     "front_km": 1.45,
+     "growth_ha_h": 0.3
+    }
+   ],
+   "perimeter": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.95464,
+       49.50244
+      ],
+      [
+       5.95469,
+       49.5031
+      ],
+      [
+       5.9559,
+       49.50501
+      ],
+      [
+       5.95679,
+       49.50549
+      ],
+      [
+       5.96074,
+       49.50436
+      ],
+      [
+       5.96149,
+       49.50354
+      ],
+      [
+       5.96137,
+       49.503
+      ],
+      [
+       5.96074,
+       49.5025
+      ],
+      [
+       5.95674,
+       49.50162
+      ],
+      [
+       5.95543,
+       49.50175
+      ],
+      [
+       5.95464,
+       49.50244
+      ]
+     ]
+    ]
+   },
+   "front": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      5.95464,
+      49.50244
+     ],
+     [
+      5.95469,
+      49.5031
+     ],
+     [
+      5.9559,
+      49.50501
+     ],
+     [
+      5.95679,
+      49.50549
+     ],
+     [
+      5.96074,
+      49.50436
+     ],
+     [
+      5.96149,
+      49.50354
+     ],
+     [
+      5.96137,
+      49.503
+     ],
+     [
+      5.96074,
+      49.5025
+     ],
+     [
+      5.95674,
+      49.50162
+     ],
+     [
+      5.95543,
+      49.50175
+     ],
+     [
+      5.95464,
+      49.50244
+     ]
+    ]
+   },
+   "perimetro": {
+    "clave": "v2|3|79234dd6fcf6",
+    "revisado": "2026-12-07T08:09Z",
+    "calculado": "2026-12-07T08:09Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
   },
   {
    "id": "FR-IN-20261206-002",
@@ -82232,7 +82377,70 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261207-001",
+   "primera": "2026-12-07T01:41Z",
+   "ultima": "2026-12-07T01:41Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 0.9,
+   "frp_total": 0.9,
+   "ha_focos": 16.3,
+   "centro": [
+    9.30472,
+    42.4352
+   ],
+   "bbox": [
+    9.3021,
+    42.43348,
+    9.30734,
+    42.43692
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       9.30734,
+       42.43348
+      ],
+      [
+       9.30734,
+       42.43692
+      ],
+      [
+       9.3021,
+       42.43692
+      ],
+      [
+       9.3021,
+       42.43348
+      ],
+      [
+       9.30734,
+       42.43348
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Morosaglia",
+    "insee": "2B169",
+    "provincia": "Haute-Corse",
+    "comunidad": "Corse"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-06T23:22Z"
+ "actualizado": "2026-12-07T08:09Z"
 }
