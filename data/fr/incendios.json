@@ -68197,7 +68197,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4215ae5c789c",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 0.0,
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|88b90aa9c107",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 0.9,
@@ -75276,7 +75276,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75669,7 +75669,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|53792dd8cda9",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 1.0,
@@ -76049,7 +76049,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76164,7 +76164,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|53792dd8cda9",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -76539,7 +76539,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76745,7 +76745,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76978,7 +76978,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b6e7736d40e1",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": false,
     "ha": 1.5,
@@ -77299,7 +77299,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|0ef807f54b0c",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 0.0,
@@ -77852,7 +77852,7 @@
    "effis_ha": 16,
    "perimetro": {
     "clave": "v2|4|6b13038940bb",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 921.5,
@@ -83211,12 +83211,12 @@
    },
    "lugar": null,
    "lugar_focos": 3,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|79234dd6fcf6",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T08:09Z",
     "definitivo": false,
     "sin_imagen": true
@@ -83474,7 +83474,7 @@
     "comunidad": "Corse"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -83595,6 +83595,38 @@
      ]
     ]
    },
+   "natura": [
+    {
+     "codigo": "FR7200742",
+     "nombre": "Massif du Moulle de Jaout",
+     "tipo": "ZSC",
+     "ha": 64.8
+    },
+    {
+     "codigo": "FR7210089",
+     "nombre": "Pènes du Moulle de Jaout",
+     "tipo": "ZPS",
+     "ha": 64.8
+    }
+   ],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Louvie-Soubiron",
+    "insee": "64354",
+    "provincia": "Pyrénées-Atlantiques",
+    "comunidad": "Nouvelle-Aquitaine"
+   },
+   "lugar_focos": 6,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|6|6daa6d0c091d",
+    "revisado": "2026-12-08T07:41Z",
+    "calculado": "2026-12-07T21:53Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 30.7,
    "steps": 2,
    "front_km": 1.25,
@@ -83696,38 +83728,6 @@
       43.0135
      ]
     ]
-   },
-   "natura": [
-    {
-     "codigo": "FR7200742",
-     "nombre": "Massif du Moulle de Jaout",
-     "tipo": "ZSC",
-     "ha": 64.8
-    },
-    {
-     "codigo": "FR7210089",
-     "nombre": "Pènes du Moulle de Jaout",
-     "tipo": "ZPS",
-     "ha": 64.8
-    }
-   ],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Louvie-Soubiron",
-    "insee": "64354",
-    "provincia": "Pyrénées-Atlantiques",
-    "comunidad": "Nouvelle-Aquitaine"
-   },
-   "lugar_focos": 6,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|6|6daa6d0c091d",
-    "revisado": "2026-12-07T21:53Z",
-    "calculado": "2026-12-07T21:53Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -83788,6 +83788,34 @@
       ]
      ]
     ]
+   },
+   "natura": [
+    {
+     "codigo": "FR9110033",
+     "nombre": "Les Cévennes",
+     "tipo": "ZPS",
+     "ha": 31.5
+    }
+   ],
+   "cobertura": {
+    "matorral": 1.0
+   },
+   "lugar": {
+    "municipio": "Pont de Montvert - Sud Mont Lozère",
+    "insee": "48116",
+    "provincia": "Lozère",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 3,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|3|a42ebca3641f",
+    "revisado": "2026-12-08T07:41Z",
+    "calculado": "2026-12-07T21:53Z",
+    "definitivo": false,
+    "sin_imagen": true
    },
    "perimeter_ha": 17.4,
    "steps": 2,
@@ -83902,34 +83930,6 @@
       44.40484
      ]
     ]
-   },
-   "natura": [
-    {
-     "codigo": "FR9110033",
-     "nombre": "Les Cévennes",
-     "tipo": "ZPS",
-     "ha": 31.5
-    }
-   ],
-   "cobertura": {
-    "matorral": 1.0
-   },
-   "lugar": {
-    "municipio": "Pont de Montvert - Sud Mont Lozère",
-    "insee": "48116",
-    "provincia": "Lozère",
-    "comunidad": "Occitanie"
-   },
-   "lugar_focos": 3,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|3|a42ebca3641f",
-    "revisado": "2026-12-07T21:53Z",
-    "calculado": "2026-12-07T21:53Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -84026,7 +84026,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|d73b4f3121c6",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84129,7 +84129,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|a42ebca3641f",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84212,7 +84212,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|a42ebca3641f",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84289,7 +84289,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|c3e60c130389",
-    "revisado": "2026-12-07T21:53Z",
+    "revisado": "2026-12-08T07:41Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84485,5 +84485,5 @@
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-07T21:53Z"
+ "actualizado": "2026-12-08T07:41Z"
 }
