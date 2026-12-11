@@ -55286,12 +55286,6 @@
    "estado": "inactivo",
    "effis": [
     {
-     "id": 871331,
-     "firedate": "2026-11-03T11:46Z",
-     "area_ha": 2,
-     "actualizado": "2026-11-09"
-    },
-    {
      "id": 871334,
      "firedate": "2026-11-03T11:46Z",
      "area_ha": 0,
@@ -55313,6 +55307,12 @@
      "id": 871332,
      "firedate": "2026-11-03T11:46Z",
      "area_ha": 45,
+     "actualizado": "2026-11-09"
+    },
+    {
+     "id": 871331,
+     "firedate": "2026-11-03T11:46Z",
+     "area_ha": 2,
      "actualizado": "2026-11-09"
     }
    ],
@@ -68459,7 +68459,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|11|64106aaa0c4c",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.9,
@@ -69667,7 +69667,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|423d4cd0ce58",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 821.6,
@@ -74656,7 +74656,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|ad2b810b1e36",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 1.1,
@@ -74983,7 +74983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|88b90aa9c107",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 0.9,
@@ -75276,7 +75276,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5b48ef52d93b",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 0.8,
@@ -75669,7 +75669,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|53792dd8cda9",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 1.0,
@@ -76049,7 +76049,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|6b2e80f88e5f",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": false,
     "ha": 0.1,
@@ -76164,7 +76164,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|53792dd8cda9",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-05T00:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -76539,7 +76539,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|d8222bbc2dbe",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-28T10:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76745,7 +76745,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|79234dd6fcf6",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "sin_imagen": true
@@ -76978,7 +76978,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|737f0cb26016",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -77262,7 +77262,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|efff9bab9277",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 19.4,
@@ -78152,7 +78152,7 @@
    "effis_ha": 16,
    "perimetro": {
     "clave": "v2|4|6b13038940bb",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 921.5,
@@ -83516,7 +83516,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|79234dd6fcf6",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-07T08:09Z",
     "definitivo": false,
     "sin_imagen": true
@@ -83941,7 +83941,7 @@
    "effis_ha": 36,
    "perimetro": {
     "clave": "v2|6|3ca273894aff",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 25.5,
@@ -84546,7 +84546,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|3|a42ebca3641f",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84767,7 +84767,7 @@
    "effis_ha": 5,
    "perimetro": {
     "clave": "v2|2|d73b4f3121c6",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -84916,7 +84916,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|a42ebca3641f",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -85183,7 +85183,7 @@
    "effis_ha": 2,
    "perimetro": {
     "clave": "v2|2|a42ebca3641f",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -85267,7 +85267,7 @@
    "effis_ha": 2,
    "perimetro": {
     "clave": "v2|1|20152722254a",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "ha": 5.4,
@@ -85689,7 +85689,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|a86cd0d24d32",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 0.0,
@@ -85905,11 +85905,18 @@
    },
    "lugar_focos": 4,
    "estado": "reciente",
-   "effis": [],
-   "effis_ha": null,
+   "effis": [
+    {
+     "id": 871757,
+     "firedate": "2026-12-08T11:46Z",
+     "area_ha": 10,
+     "actualizado": "2026-12-11"
+    }
+   ],
+   "effis_ha": 10,
    "perimetro": {
     "clave": "v2|4|ad4c5d348bb5",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 0.0,
@@ -86171,7 +86178,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|cf5a1cc17518",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -86248,7 +86255,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|3dafaa645b9d",
-    "revisado": "2026-12-11T03:26Z",
+    "revisado": "2026-12-11T20:51Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -86403,15 +86410,51 @@
     "provincia": "Alpes-de-Haute-Provence"
    },
    "lugar_focos": 4,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|4|d66df45de414",
-    "revisado": "2026-12-11T03:26Z",
-    "calculado": "2026-12-11T03:26Z",
+    "clave": "v2|4|1f5288d0ed4e",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T20:51Z",
     "definitivo": false,
-    "sin_imagen": true
+    "ha": 0.0,
+    "severidad": {
+     "baja": 0.0,
+     "moderada": 0.0,
+     "alta": 0.0
+    },
+    "imagenes": [
+     "2026-12-11"
+    ],
+    "fecha_antes": "2026-12-04",
+    "fecha_despues": "2026-12-11",
+    "una_imagen": 1.0,
+    "cobertura": 1.0,
+    "natura": [],
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        5.96143,
+        43.89307
+       ],
+       [
+        5.96117,
+        43.89289
+       ],
+       [
+        5.96142,
+        43.89289
+       ],
+       [
+        5.96143,
+        43.89307
+       ]
+      ]
+     ]
+    }
    }
   },
   {
@@ -86547,11 +86590,153 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|f92515503085",
-    "revisado": "2026-12-11T03:26Z",
-    "calculado": "2026-12-09T20:57Z",
+    "clave": "v2|1|102def35abb0",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T20:51Z",
     "definitivo": false,
-    "sin_imagen": true
+    "ha": 1.6,
+    "severidad": {
+     "baja": 0.9,
+     "moderada": 0.7,
+     "alta": 0.0
+    },
+    "imagenes": [
+     "2026-12-11"
+    ],
+    "fecha_antes": "2026-12-08",
+    "fecha_despues": "2026-12-11",
+    "una_imagen": 1.0,
+    "cobertura": 0.28,
+    "nublado": true,
+    "natura": [
+     {
+      "codigo": "FR9400579",
+      "nombre": "Monte d'Oro / Vizzavona",
+      "tipo": "ZSC",
+      "ha": 0.6
+     }
+    ],
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         9.07165,
+         42.1533
+        ],
+        [
+         9.07214,
+         42.15312
+        ],
+        [
+         9.07214,
+         42.15258
+        ],
+        [
+         9.07165,
+         42.15258
+        ],
+        [
+         9.07165,
+         42.1533
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         9.06657,
+         42.15385
+        ],
+        [
+         9.06609,
+         42.15385
+        ],
+        [
+         9.06585,
+         42.15367
+        ],
+        [
+         9.06585,
+         42.15403
+        ],
+        [
+         9.06657,
+         42.15385
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         9.06681,
+         42.15439
+        ],
+        [
+         9.06657,
+         42.15403
+        ],
+        [
+         9.06657,
+         42.15439
+        ],
+        [
+         9.06681,
+         42.15439
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         9.06875,
+         42.15457
+        ],
+        [
+         9.06851,
+         42.15475
+        ],
+        [
+         9.06875,
+         42.15475
+        ],
+        [
+         9.06875,
+         42.15457
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         9.07166,
+         42.15546
+        ],
+        [
+         9.07093,
+         42.15438
+        ],
+        [
+         9.07069,
+         42.15492
+        ],
+        [
+         9.06996,
+         42.15511
+        ],
+        [
+         9.0702,
+         42.15565
+        ],
+        [
+         9.07166,
+         42.15546
+        ]
+       ]
+      ]
+     ]
+    }
    }
   },
   {
@@ -86726,6 +86911,32 @@
      ]
     ]
    },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Lordat",
+    "insee": "09171",
+    "provincia": "Ariège",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 4,
+   "estado": "reciente",
+   "effis": [
+    {
+     "id": 871756,
+     "firedate": "2026-12-10T11:53Z",
+     "area_ha": 20,
+     "actualizado": "2026-12-11"
+    }
+   ],
+   "effis_ha": 20,
+   "perimetro": {
+    "clave": "v2|4|e345717064a5",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T03:26Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 35.0,
    "steps": 1,
    "front_km": 2.84,
@@ -86863,25 +87074,6 @@
       42.80227
      ]
     ]
-   },
-   "natura": [],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Lordat",
-    "insee": "09171",
-    "provincia": "Ariège",
-    "comunidad": "Occitanie"
-   },
-   "lugar_focos": 4,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|4|e345717064a5",
-    "revisado": "2026-12-11T03:26Z",
-    "calculado": "2026-12-11T03:26Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -86958,6 +87150,25 @@
       ]
      ]
     ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Allègre-les-Fumades",
+    "insee": "30008",
+    "provincia": "Gard",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 3,
+   "estado": "reciente",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|3|e3fc53f62504",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T03:26Z",
+    "definitivo": false,
+    "sin_imagen": true
    },
    "perimeter_ha": 17.6,
    "steps": 1,
@@ -87072,25 +87283,6 @@
       44.20996
      ]
     ]
-   },
-   "natura": [],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Allègre-les-Fumades",
-    "insee": "30008",
-    "provincia": "Gard",
-    "comunidad": "Occitanie"
-   },
-   "lugar_focos": 3,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|3|e3fc53f62504",
-    "revisado": "2026-12-11T03:26Z",
-    "calculado": "2026-12-11T03:26Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -87161,10 +87353,250 @@
     "comunidad": "Occitanie"
    },
    "lugar_focos": 2,
+   "estado": "reciente",
+   "effis": [
+    {
+     "id": 871754,
+     "firedate": "2026-12-10T11:53Z",
+     "area_ha": 1,
+     "actualizado": "2026-12-11"
+    }
+   ],
+   "effis_ha": 1,
+   "perimetro": {
+    "clave": "v2|2|a4291830eb17",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T20:51Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
+  },
+  {
+   "id": "FR-IN-20261211-001",
+   "primera": "2026-12-11T11:49Z",
+   "ultima": "2026-12-11T12:31Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 2,
+   "satelites": [
+    "NOAA-20",
+    "NOAA-21"
+   ],
+   "frp_max": 2.6,
+   "frp_total": 5.2,
+   "ha_focos": 21.2,
+   "centro": [
+    5.37532,
+    43.90487
+   ],
+   "bbox": [
+    5.37273,
+    43.90282,
+    5.37791,
+    43.9078
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.37791,
+       43.9065
+      ],
+      [
+       5.37791,
+       43.90324
+      ],
+      [
+       5.37685,
+       43.90324
+      ],
+      [
+       5.37685,
+       43.90282
+      ],
+      [
+       5.37273,
+       43.90282
+      ],
+      [
+       5.37273,
+       43.9078
+      ],
+      [
+       5.37685,
+       43.9078
+      ],
+      [
+       5.37685,
+       43.9065
+      ],
+      [
+       5.37791,
+       43.9065
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Apt",
+    "insee": "84003",
+    "provincia": "Vaucluse",
+    "comunidad": "Provence-Alpes-Côte d'Azur"
+   },
+   "lugar_focos": 2,
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261211-002",
+   "primera": "2026-12-11T11:49Z",
+   "ultima": "2026-12-11T11:49Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 3.6,
+   "frp_total": 7.1,
+   "ha_focos": 33.9,
+   "centro": [
+    2.90723,
+    44.78777
+   ],
+   "bbox": [
+    2.90372,
+    44.78496,
+    2.91074,
+    44.79059
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       2.91074,
+       44.79038
+      ],
+      [
+       2.91074,
+       44.78496
+      ],
+      [
+       2.90372,
+       44.78517
+      ],
+      [
+       2.90372,
+       44.79059
+      ],
+      [
+       2.91074,
+       44.79038
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Lieutadès",
+    "insee": "15106",
+    "provincia": "Cantal",
+    "comunidad": "Auvergne-Rhône-Alpes"
+   },
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261211-003",
+   "primera": "2026-12-11T12:31Z",
+   "ultima": "2026-12-11T12:31Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 3.8,
+   "frp_total": 3.8,
+   "ha_focos": 13.7,
+   "centro": [
+    4.50854,
+    43.69935
+   ],
+   "bbox": [
+    4.50618,
+    43.69772,
+    4.5109,
+    43.70098
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.5109,
+       43.69772
+      ],
+      [
+       4.5109,
+       43.70098
+      ],
+      [
+       4.50618,
+       43.70098
+      ],
+      [
+       4.50618,
+       43.69772
+      ],
+      [
+       4.5109,
+       43.69772
+      ]
+     ]
+    ]
+   },
+   "natura": [
+    {
+     "codigo": "FR9310019",
+     "nombre": "Camargue",
+     "tipo": "ZPS",
+     "ha": 13.7
+    },
+    {
+     "codigo": "FR9301592",
+     "nombre": "Camargue",
+     "tipo": "ZSC",
+     "ha": 13.6
+    }
+   ],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Arles",
+    "insee": "13004",
+    "provincia": "Bouches-du-Rhône",
+    "comunidad": "Provence-Alpes-Côte d'Azur"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|1|89755227a486",
+    "revisado": "2026-12-11T20:51Z",
+    "calculado": "2026-12-11T20:51Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
   }
  ],
- "actualizado": "2026-12-11T03:26Z"
+ "actualizado": "2026-12-11T20:51Z"
 }
