@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Vigie des incendies</title>
+<id>https://asensio94.github.io/vigia-incendios/fr/</id><link href="https://asensio94.github.io/vigia-incendios/fr/"/><link rel="self" href="https://asensio94.github.io/vigia-incendios/fr/feed.xml"/>
+<updated>2026-12-12T11:04:00Z</updated><author><name>Vigie des incendies</name></author>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261212-001</id><title>Incendie à lieu sans nom</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261212-001"/><updated>2026-12-12T02:28:00Z</updated>
+<summary>3 foyers en 3 passages, du 2026-12-12T00:47Z au 2026-12-12T02:28Z (UTC). Pixels avec foyers : 47,7 ha. Périmètre estimé : 17,4 ha ; front actif de 1,5 km au dernier passage. Brûle sur : végétation naturelle.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261211-003</id><title>Incendie à Arles (Bouches-du-Rhône)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261211-003"/><updated>2026-12-11T12:31:00Z</updated>
+<summary>1 foyers en 1 passages, du 2026-12-11T12:31Z au 2026-12-11T12:31Z (UTC). Pixels avec foyers : 13,7 ha. Brûle sur : sans données. Natura 2000 : ZPS Camargue, ZSC Camargue.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-001</id><title>Incendie à Lordat (Ariège)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-001"/><updated>2026-12-10T13:50:00Z</updated>
+<summary>4 foyers en 2 passages, du 2026-12-10T12:53Z au 2026-12-10T13:50Z (UTC). Pixels avec foyers : 72,9 ha. Périmètre estimé : 35,0 ha ; front actif de 2,8 km au dernier passage. Brûle sur : sans données. Contour EFFIS : 20,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-003</id><title>Incendie à Verdun (Ariège)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-003"/><updated>2026-12-10T13:50:00Z</updated>
+<summary>2 foyers en 2 passages, du 2026-12-10T12:53Z au 2026-12-10T13:50Z (UTC). Pixels avec foyers : 33,4 ha. Brûle sur : sans données. Contour EFFIS : 1,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261209-002</id><title>Incendie à Le Castellet (Alpes-de-Haute-Provence)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261209-002"/><updated>2026-12-10T12:53:00Z</updated>
+<summary>4 foyers en 3 passages, du 2026-12-09T15:24Z au 2026-12-10T12:53Z (UTC). Pixels avec foyers : 34,7 ha. Brûle sur : sans données.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-002</id><title>Incendie à Allègre-les-Fumades (Gard)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261210-002"/><updated>2026-12-10T12:53:00Z</updated>
+<summary>3 foyers en 2 passages, du 2026-12-10T12:08Z au 2026-12-10T12:53Z (UTC). Pixels avec foyers : 48,5 ha. Périmètre estimé : 17,6 ha ; front actif de 2,0 km au dernier passage. Brûle sur : sans données.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-001</id><title>Incendie à Tourouzelle (Aude)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-001"/><updated>2026-12-09T13:10:00Z</updated>
+<summary>6 foyers en 3 passages, du 2026-12-08T11:51Z au 2026-12-09T13:10Z (UTC). Pixels avec foyers : 53,5 ha. Périmètre estimé : 22,4 ha ; front actif de 1,8 km au dernier passage. Brûle sur : sans données.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261209-004</id><title>Incendie à Pastricciola (Corse-du-Sud)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261209-004"/><updated>2026-12-09T13:10:00Z</updated>
+<summary>1 foyers en 1 passages, du 2026-12-09T13:10Z au 2026-12-09T13:10Z (UTC). Pixels avec foyers : 27,3 ha. Brûle sur : sans données. Natura 2000 : ZSC Monte d'Oro / Vizzavona. Surface brûlée estimée avec Sentinel-2 : au moins 1,6 ha (provisoire), mesurée avec une seule image.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-002</id><title>Incendie à Ascou (Ariège)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-002"/><updated>2026-12-08T13:29:00Z</updated>
+<summary>4 foyers en 2 passages, du 2026-12-08T12:46Z au 2026-12-08T13:29Z (UTC). Pixels avec foyers : 50,2 ha. Périmètre estimé : 24,1 ha ; front actif de 2,0 km au dernier passage. Brûle sur : sans données. Contour EFFIS : 10,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-005</id><title>Incendie à Cassagnas (Lozère)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-005"/><updated>2026-12-08T12:46:00Z</updated>
+<summary>4 foyers en 2 passages, du 2026-12-07T13:05Z au 2026-12-08T12:46Z (UTC). Pixels avec foyers : 69,6 ha. Périmètre estimé : 33,2 ha ; front actif de 1,6 km au dernier passage. Brûle sur : sans données. Natura 2000 : ZPS Les Cévennes, ZSC Vallées du Tarn, du Tarnon et de la Mimente.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-003</id><title>Incendie à Mont Lozère et Goulet (Lozère)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-003"/><updated>2026-12-08T12:46:00Z</updated>
+<summary>2 foyers en 1 passages, du 2026-12-08T12:46Z au 2026-12-08T12:46Z (UTC). Pixels avec foyers : 28,1 ha. Brûle sur : sans données. Natura 2000 : ZPS Les Cévennes, ZSC Mont Lozère.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-006</id><title>Incendie à Pont de Montvert - Sud Mont Lozère (Lozère)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-006"/><updated>2026-12-08T11:51:00Z</updated>
+<summary>2 foyers en 2 passages, du 2026-12-07T11:25Z au 2026-12-08T11:51Z (UTC). Pixels avec foyers : 89,5 ha. Brûle sur : sans données. Natura 2000 : ZPS Les Cévennes, ZSC Vallées du Tarn, du Tarnon et de la Mimente. Contour EFFIS : 2,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-004</id><title>Incendie à Sauclières (Aveyron)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261208-004"/><updated>2026-12-08T11:51:00Z</updated>
+<summary>1 foyers en 1 passages, du 2026-12-08T11:51Z au 2026-12-08T11:51Z (UTC). Pixels avec foyers : 19,0 ha. Brûle sur : sans données. Natura 2000 : ZPS Gorges de la Dourbie et causses avoisinants.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-002</id><title>Incendie à Louvie-Soubiron (Pyrénées-Atlantiques)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-002"/><updated>2026-12-07T13:48:00Z</updated>
+<summary>6 foyers en 3 passages, du 2026-12-07T12:08Z au 2026-12-07T13:48Z (UTC). Pixels avec foyers : 64,8 ha. Périmètre estimé : 30,7 ha ; front actif de 1,2 km au dernier passage. Brûle sur : sans données. Natura 2000 : ZSC Massif du Moulle de Jaout, ZPS Pènes du Moulle de Jaout. Surface brûlée estimée avec Sentinel-2 : 25,5 ha (provisoire). Contour EFFIS : 36,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-003</id><title>Incendie à Pont de Montvert - Sud Mont Lozère (Lozère)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-003"/><updated>2026-12-07T13:05:00Z</updated>
+<summary>3 foyers en 3 passages, du 2026-12-07T11:25Z au 2026-12-07T13:05Z (UTC). Pixels avec foyers : 63,2 ha. Périmètre estimé : 17,4 ha ; front actif de 1,7 km au dernier passage. Brûle sur : végétation naturelle. Natura 2000 : ZPS Les Cévennes. Contour EFFIS : 3,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-004</id><title>Incendie à Arrigas (Gard)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-004"/><updated>2026-12-07T12:08:00Z</updated>
+<summary>2 foyers en 2 passages, du 2026-12-07T11:25Z au 2026-12-07T12:08Z (UTC). Pixels avec foyers : 72,0 ha. Brûle sur : sans données. Natura 2000 : ZPS Les Cévennes, ZSC Massif de l'Aigoual et du Lingas. Contour EFFIS : 5,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-007</id><title>Incendie à Casamaccioli (Haute-Corse)</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261207-007"/><updated>2026-12-07T12:08:00Z</updated>
+<summary>1 foyers en 1 passages, du 2026-12-07T12:08Z au 2026-12-07T12:08Z (UTC). Pixels avec foyers : 15,2 ha. Brûle sur : sans données. Natura 2000 : ZSC Massif du Rotondo. Surface brûlée estimée avec Sentinel-2 : 5,4 ha (provisoire), mesurée avec une seule image. Contour EFFIS : 2,0 ha.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261206-001</id><title>Incendie à lieu sans nom</title>
+<link href="https://asensio94.github.io/vigia-incendios/fr/#FR-IN-20261206-001"/><updated>2026-12-07T01:41:00Z</updated>
+<summary>3 foyers en 3 passages, du 2026-12-06T01:00Z au 2026-12-07T01:41Z (UTC). Pixels avec foyers : 44,1 ha. Périmètre estimé : 14,8 ha ; front actif de 1,4 km au dernier passage. Brûle sur : sol urbain ou industriel.</summary></entry>
+</feed>
