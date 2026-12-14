@@ -355497,7 +355497,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|20|9d7fc81ed52e",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.2,
@@ -356524,7 +356524,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|fafb51e26f43",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-25T22:32Z",
     "definitivo": false,
     "ha": 24.2,
@@ -357250,7 +357250,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|1d71d3e9512c",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 1.8,
@@ -357469,7 +357469,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|522db5cbf3f1",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": true,
     "ha": 792.2,
@@ -360682,7 +360682,7 @@
    "effis_ha": 207,
    "perimetro": {
     "clave": "v2|26|072c3582af6b",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-29T17:50Z",
     "definitivo": true,
     "ha": 169.1,
@@ -362465,7 +362465,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|14|0dafb1367bb8",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 412.5,
@@ -365384,7 +365384,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|796e2c18cc45",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-25T22:32Z",
     "definitivo": false,
     "ha": 0.3,
@@ -365681,7 +365681,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|e14bbcdf01b3",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 15.6,
@@ -366068,7 +366068,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|4|cad61e6650fa",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-02T10:52Z",
     "definitivo": true,
     "ha": 1.5,
@@ -366339,7 +366339,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|085d8eb91c60",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-05T17:58Z",
     "definitivo": true,
     "ha": 73.0,
@@ -367145,7 +367145,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|a6559fd675bd",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-26T23:53Z",
     "definitivo": false,
     "ha": 25.4,
@@ -367748,7 +367748,7 @@
    "effis_ha": 7,
    "perimetro": {
     "clave": "v2|2|5016de2609d6",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": true,
     "ha": 2.6,
@@ -367986,7 +367986,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|ff383210ddb3",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 30.6,
@@ -368589,7 +368589,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|3b25d6461ade",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-28T18:57Z",
     "definitivo": false,
     "ha": 0.6,
@@ -368848,7 +368848,7 @@
    "effis_ha": 0,
    "perimetro": {
     "clave": "v2|1|c12f3cb075eb",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-27T18:58Z",
     "definitivo": true,
     "ha": 0.0,
@@ -369561,7 +369561,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|682da8afea46",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-02T10:52Z",
     "definitivo": false,
     "ha": 2.0,
@@ -369871,7 +369871,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|9eaa381ba02d",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": true,
     "ha": 0.0,
@@ -370473,7 +370473,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|42893f0bcbfd",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": true,
     "ha": 0.0,
@@ -370933,7 +370933,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|17fbaa41a38e",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": true,
     "ha": 0.2,
@@ -371363,7 +371363,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|aaf99e8289f1",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-11-30T22:33Z",
     "definitivo": true,
     "ha": 0.0,
@@ -371594,7 +371594,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|9634aeafbcb8",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 1.7,
@@ -372000,7 +372000,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|9ea1e7c1e484",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-05T17:58Z",
     "definitivo": true,
     "ha": 4.0,
@@ -372847,7 +372847,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|457a72dc8367",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 0.6,
@@ -373297,7 +373297,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|4a7e5e5f1a53",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-02T10:52Z",
     "definitivo": true,
     "ha": 0.0,
@@ -373589,7 +373589,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|164e8cb54797",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-02T10:52Z",
     "definitivo": false,
     "ha": 6.5,
@@ -373774,7 +373774,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|ea7dfa972243",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 21.6,
@@ -374137,7 +374137,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|9d18b80a3c75",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-04T17:58Z",
     "definitivo": true,
     "ha": 42.3,
@@ -374888,7 +374888,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|629edda16246",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 0.7,
@@ -375240,7 +375240,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|e23abd4d24db",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.1,
@@ -375372,7 +375372,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|1ad677db58e0",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-04T08:36Z",
     "definitivo": true,
     "ha": 0.0,
@@ -375571,7 +375571,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|96eb3da4b522",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "ha": 9.0,
@@ -375983,7 +375983,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|972b233db177",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -376154,7 +376154,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|773422941b65",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-07T21:53Z",
     "definitivo": false,
     "ha": 3.5,
@@ -376811,7 +376811,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|680fc1572096",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 19.4,
@@ -377530,7 +377530,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|9402740a1f78",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -377816,7 +377816,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|164e8cb54797",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-02T10:52Z",
     "definitivo": false,
     "ha": 6.5,
@@ -378082,7 +378082,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|c091caa489b0",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 11.3,
@@ -378848,7 +378848,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|6ff9d95f08d6",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -379065,7 +379065,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|c091caa489b0",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 0.3,
@@ -379602,7 +379602,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|63635c5e10ed",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.2,
@@ -379867,7 +379867,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|568e1077b317",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -380096,7 +380096,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|dd2ea96fd1ea",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -380303,7 +380303,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|f21a076f3c77",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-06T23:22Z",
     "definitivo": true,
     "ha": 0.5,
@@ -380538,7 +380538,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|b9d74e77e3ef",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": true,
     "ha": 2.1,
@@ -381023,7 +381023,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|c091caa489b0",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 17.1,
@@ -381754,7 +381754,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|30884e366e3b",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -381915,7 +381915,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|1|c3cc55d80267",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 18.5,
@@ -382305,7 +382305,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4c5fcdfe10f3",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-09T20:57Z",
     "definitivo": true,
     "ha": 0.0,
@@ -382430,7 +382430,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|c07323802263",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 5.2,
@@ -383113,7 +383113,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|368a9ec5f8b1",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": true,
     "ha": 0.0,
@@ -383204,7 +383204,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|765b786b0705",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": true,
     "ha": 0.0,
@@ -383359,7 +383359,7 @@
    "effis_ha": 9,
    "perimetro": {
     "clave": "v2|6|cabafaf10beb",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-09T20:57Z",
     "definitivo": false,
     "ha": 15.7,
@@ -383839,7 +383839,7 @@
    "effis_ha": 5,
    "perimetro": {
     "clave": "v2|2|55eb32d90f97",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 3.8,
@@ -384045,7 +384045,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4fa0e111daf4",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 2.6,
@@ -384299,7 +384299,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|ab52b372f8f4",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.0,
@@ -384531,7 +384531,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|0e8ad92a5a52",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 0.4,
@@ -384940,7 +384940,7 @@
    "effis_ha": 6,
    "perimetro": {
     "clave": "v2|2|442005ed9e0b",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-09T20:57Z",
     "definitivo": false,
     "ha": 7.5,
@@ -385349,7 +385349,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|fd3468054910",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 2.8,
@@ -385880,7 +385880,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|55eb32d90f97",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 4.8,
@@ -386600,7 +386600,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|8ac54db47e3a",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -386850,7 +386850,7 @@
    "effis_ha": 19,
    "perimetro": {
     "clave": "v2|4|e15104e54edc",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-09T20:57Z",
     "definitivo": false,
     "ha": 21.2,
@@ -387461,7 +387461,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|f3cd82775ec2",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 17.8,
@@ -388264,7 +388264,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|1fef58864ae6",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "ha": 3.0,
@@ -389066,7 +389066,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|f9ab707e4ef2",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.1,
@@ -389447,7 +389447,7 @@
    "effis_ha": 5,
    "perimetro": {
     "clave": "v2|1|e1654d2d72e9",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": false,
     "ha": 0.0,
@@ -389769,7 +389769,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|f19d0bbdecac",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": false,
     "ha": 1.4,
@@ -390185,7 +390185,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|69ca2c88da44",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.0,
@@ -390432,7 +390432,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|3|d1261dfeb43a",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": false,
     "sin_imagen": true
@@ -390930,7 +390930,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|487f2a6f7c9a",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T02:53Z",
     "definitivo": false,
     "ha": 454.0,
@@ -393339,7 +393339,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|8c55226a8cb7",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.0,
@@ -393580,7 +393580,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|779b16c58966",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 6.1,
@@ -393890,7 +393890,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|b174cdc760af",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 1.6,
@@ -394337,7 +394337,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|245183b58ef7",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.5,
@@ -394787,7 +394787,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|7d9970a15b2f",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.0,
@@ -395155,12 +395155,12 @@
     "provincia": "Región de Murcia"
    },
    "lugar_focos": 10,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|10|1aa887d87a79",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "sin_imagen": true
@@ -395531,7 +395531,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|10|030d184d416d",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 10.3,
@@ -396643,7 +396643,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|387740773456",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.6,
@@ -397629,6 +397629,24 @@
      ]
     ]
    },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Alosno",
+    "provincia": "Huelva",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 3,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|3|276bc1229291",
+    "revisado": "2026-12-14T07:53Z",
+    "calculado": "2026-12-13T17:40Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 11.4,
    "steps": 1,
    "front_km": 1.38,
@@ -397718,24 +397736,6 @@
       37.58964
      ]
     ]
-   },
-   "natura": [],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Alosno",
-    "provincia": "Huelva",
-    "comunidad": "Andalucía"
-   },
-   "lugar_focos": 3,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|3|276bc1229291",
-    "revisado": "2026-12-13T17:40Z",
-    "calculado": "2026-12-13T17:40Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -397820,12 +397820,12 @@
     "comunidad": "Andalucía"
    },
    "lugar_focos": 2,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|030d184d416d",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.3,
@@ -397955,7 +397955,7 @@
     "comunidad": "Castilla-La Mancha"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -398017,7 +398017,7 @@
     "comunidad": "Castilla-La Mancha"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -398086,12 +398086,12 @@
     "comunidad": "Castilla-La Mancha"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|ad9d1405f055",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.2,
@@ -398217,7 +398217,7 @@
     "comunidad": "Aragón"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -398353,7 +398353,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|00bc14aff2ab",
-    "revisado": "2026-12-13T17:40Z",
+    "revisado": "2026-12-14T07:53Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "sin_imagen": true
@@ -398482,7 +398482,436 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "IN-20261214-001",
+   "primera": "2026-12-14T01:11Z",
+   "ultima": "2026-12-14T02:51Z",
+   "n_focos": 3,
+   "n_viirs": 3,
+   "pasadas": 3,
+   "satelites": [
+    "NOAA-20",
+    "NOAA-21"
+   ],
+   "frp_max": 1.3,
+   "frp_total": 3.3,
+   "ha_focos": 89.7,
+   "centro": [
+    -4.0606,
+    38.67892
+   ],
+   "bbox": [
+    -4.07375,
+    38.67701,
+    -4.05593,
+    38.68607
+   ],
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -4.05593,
+        38.68053
+       ],
+       [
+        -4.05593,
+        38.67701
+       ],
+       [
+        -4.06526,
+        38.6773
+       ],
+       [
+        -4.06526,
+        38.68174
+       ],
+       [
+        -4.0594,
+        38.68174
+       ],
+       [
+        -4.0594,
+        38.68053
+       ],
+       [
+        -4.05593,
+        38.68053
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -4.07375,
+        38.68607
+       ],
+       [
+        -4.06569,
+        38.68607
+       ],
+       [
+        -4.06569,
+        38.67929
+       ],
+       [
+        -4.07375,
+        38.67929
+       ],
+       [
+        -4.07375,
+        38.68607
+       ]
+      ]
+     ]
+    ]
+   },
+   "perimeter_ha": 29.4,
+   "steps": 2,
+   "front_km": 1.71,
+   "front_t": "2026-12-14T02:51Z",
+   "max_growth_ha_h": 7.9,
+   "progression": [
+    {
+     "t": "2026-12-14T01:11Z",
+     "ha": 16.2,
+     "pixels": 2,
+     "frp": 2.0,
+     "front_km": 2.26
+    },
+    {
+     "t": "2026-12-14T02:51Z",
+     "ha": 29.4,
+     "pixels": 1,
+     "frp": 1.3,
+     "front_km": 1.71,
+     "growth_ha_h": 7.9
+    }
+   ],
+   "perimeter": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -4.07175,
+       38.68236
+      ],
+      [
+       -4.0717,
+       38.68315
+      ],
+      [
+       -4.07118,
+       38.68383
+      ],
+      [
+       -4.07032,
+       38.68424
+      ],
+      [
+       -4.06912,
+       38.68424
+      ],
+      [
+       -4.0656,
+       38.6817
+      ],
+      [
+       -4.0633,
+       38.68085
+      ],
+      [
+       -4.05796,
+       38.67959
+      ],
+      [
+       -4.05742,
+       38.67913
+      ],
+      [
+       -4.05736,
+       38.67859
+      ],
+      [
+       -4.05777,
+       38.67805
+      ],
+      [
+       -4.05852,
+       38.67784
+      ],
+      [
+       -4.06281,
+       38.67846
+      ],
+      [
+       -4.06598,
+       38.68033
+      ],
+      [
+       -4.0707,
+       38.68125
+      ],
+      [
+       -4.07175,
+       38.68236
+      ]
+     ]
+    ]
+   },
+   "front": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       -4.06608,
+       38.68198
+      ],
+      [
+       -4.0641,
+       38.68107
+      ],
+      [
+       -4.05807,
+       38.67963
+      ],
+      [
+       -4.05746,
+       38.67919
+      ]
+     ],
+     [
+      [
+       -4.05784,
+       38.67801
+      ],
+      [
+       -4.05864,
+       38.67784
+      ],
+      [
+       -4.06281,
+       38.67846
+      ],
+      [
+       -4.0652,
+       38.67998
+      ],
+      [
+       -4.067,
+       38.68066
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Puertollano",
+    "provincia": "Ciudad Real",
+    "comunidad": "Castilla-La Mancha"
+   },
+   "lugar_focos": 3,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|3|7039a152232a",
+    "revisado": "2026-12-14T07:53Z",
+    "calculado": "2026-12-14T07:53Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
+  },
+  {
+   "id": "IN-20261214-002",
+   "primera": "2026-12-14T01:51Z",
+   "ultima": "2026-12-14T02:49Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 2,
+   "satelites": [
+    "NOAA-20",
+    "NOAA-21"
+   ],
+   "frp_max": 1.9,
+   "frp_total": 3.2,
+   "ha_focos": 23.5,
+   "centro": [
+    -4.87402,
+    42.2965
+   ],
+   "bbox": [
+    -4.87724,
+    42.2946,
+    -4.8708,
+    42.29869
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -4.8708,
+       42.2984
+      ],
+      [
+       -4.8708,
+       42.2946
+      ],
+      [
+       -4.87724,
+       42.2946
+      ],
+      [
+       -4.87698,
+       42.29869
+      ],
+      [
+       -4.8708,
+       42.2984
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Villalcón",
+    "provincia": "Palencia",
+    "comunidad": "Castilla y León"
+   },
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "IN-20261214-003",
+   "primera": "2026-12-14T01:51Z",
+   "ultima": "2026-12-14T01:51Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 0.8,
+   "frp_total": 0.8,
+   "ha_focos": 14.0,
+   "centro": [
+    1.75257,
+    41.43718
+   ],
+   "bbox": [
+    1.75023,
+    41.43555,
+    1.75491,
+    41.43881
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       1.75491,
+       41.43555
+      ],
+      [
+       1.75491,
+       41.43881
+      ],
+      [
+       1.75023,
+       41.43881
+      ],
+      [
+       1.75023,
+       41.43555
+      ],
+      [
+       1.75491,
+       41.43555
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "comunidad": "Cataluña"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "IN-20261214-004",
+   "primera": "2026-12-14T01:51Z",
+   "ultima": "2026-12-14T01:51Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 1.9,
+   "frp_total": 1.9,
+   "ha_focos": 20.2,
+   "centro": [
+    -6.56108,
+    43.31283
+   ],
+   "bbox": [
+    -6.5638,
+    43.31075,
+    -6.55836,
+    43.31491
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.55836,
+       43.31075
+      ],
+      [
+       -6.55836,
+       43.31491
+      ],
+      [
+       -6.5638,
+       43.31491
+      ],
+      [
+       -6.5638,
+       43.31075
+      ],
+      [
+       -6.55836,
+       43.31075
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Tineo",
+    "provincia": "Asturias",
+    "comunidad": "Asturias"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-13T17:40Z"
+ "actualizado": "2026-12-14T07:53Z"
 }
