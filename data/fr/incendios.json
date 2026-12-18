@@ -99036,7 +99036,7 @@
    },
    "lugar": null,
    "lugar_focos": 3,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
@@ -100195,10 +100195,82 @@
    },
    "lugar": null,
    "lugar_focos": 2,
+   "estado": "reciente",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261218-001",
+   "primera": "2026-12-18T01:34Z",
+   "ultima": "2026-12-18T02:19Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 2,
+   "satelites": [
+    "NOAA-20",
+    "NOAA-21"
+   ],
+   "frp_max": 1.1,
+   "frp_total": 1.9,
+   "ha_focos": 35.2,
+   "centro": [
+    -0.06945,
+    44.65824
+   ],
+   "bbox": [
+    -0.07451,
+    44.65558,
+    -0.0644,
+    44.66017
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.06883,
+       44.65558
+      ],
+      [
+       -0.07451,
+       44.65558
+      ],
+      [
+       -0.07451,
+       44.65984
+      ],
+      [
+       -0.0644,
+       44.66017
+      ],
+      [
+       -0.0644,
+       44.65665
+      ],
+      [
+       -0.06883,
+       44.65665
+      ],
+      [
+       -0.06883,
+       44.65558
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Saint-Hilaire-du-Bois",
+    "insee": "33419",
+    "provincia": "Gironde",
+    "comunidad": "Nouvelle-Aquitaine"
+   },
+   "lugar_focos": 2,
    "estado": "activo",
    "effis": [],
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-18T00:35Z"
+ "actualizado": "2026-12-18T06:34Z"
 }

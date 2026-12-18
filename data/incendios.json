@@ -389756,7 +389756,7 @@
     "provincia": "Valencia"
    },
    "lugar_focos": 3,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
@@ -392737,7 +392737,7 @@
     "comunidad": "Andalucía"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -392801,7 +392801,7 @@
     "provincia": "Toledo"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -392863,7 +392863,7 @@
     "comunidad": "Galicia"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -406140,7 +406140,7 @@
     "comunidad": "Canarias"
    },
    "lugar_focos": 1,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null
   },
@@ -406205,7 +406205,85 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "IN-20261218-001",
+   "primera": "2026-12-18T01:36Z",
+   "ultima": "2026-12-18T01:36Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 0.6,
+   "frp_total": 1.1,
+   "ha_focos": 29.4,
+   "centro": [
+    -4.92796,
+    37.66204
+   ],
+   "bbox": [
+    -4.93071,
+    37.65899,
+    -4.9252,
+    37.66508
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -4.9252,
+       37.66405
+      ],
+      [
+       -4.9252,
+       37.65899
+      ],
+      [
+       -4.92906,
+       37.65899
+      ],
+      [
+       -4.92906,
+       37.66002
+      ],
+      [
+       -4.93071,
+       37.66002
+      ],
+      [
+       -4.93071,
+       37.66508
+      ],
+      [
+       -4.92685,
+       37.66508
+      ],
+      [
+       -4.92685,
+       37.66405
+      ],
+      [
+       -4.9252,
+       37.66405
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "comunidad": "Andalucía",
+    "municipio": "La Carlota",
+    "provincia": "Córdoba"
+   },
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-18T00:35Z"
+ "actualizado": "2026-12-18T06:34Z"
 }
