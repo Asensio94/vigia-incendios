@@ -1,5 +1,7 @@
 # Vigía de incendios
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=spain-france-satellite-fires)
+
 Incendios con focos activos en España y en Francia metropolitana (Córcega incluida) vistos
 por satélite cada hora, sin esperar a la estadística oficial. Los focos de NASA FIRMS se agrupan en incendios con reglas fijas y se
 cruzan con la Red Natura 2000, con la cubierta del suelo (CORINE Land Cover 2018) y con las
