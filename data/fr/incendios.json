@@ -78146,7 +78146,7 @@
    "effis_ha": 16,
    "perimetro": {
     "clave": "v2|4|f7fc78823229",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": true,
     "ha": 916.6,
@@ -82833,7 +82833,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|79234dd6fcf6",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-07T08:09Z",
     "definitivo": false,
     "sin_imagen": true
@@ -83258,7 +83258,7 @@
    "effis_ha": 36,
    "perimetro": {
     "clave": "v2|6|ef403b67277b",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 27.9,
@@ -83824,7 +83824,7 @@
    "effis_ha": 10,
    "perimetro": {
     "clave": "v2|3|8f1b28baa136",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 5.2,
@@ -84197,7 +84197,7 @@
    "effis_ha": 13,
    "perimetro": {
     "clave": "v2|2|9e8ffca7f4a3",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 501.9,
@@ -86538,7 +86538,7 @@
    "effis_ha": 25,
    "perimetro": {
     "clave": "v2|4|8f1b28baa136",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 889.0,
@@ -91659,7 +91659,7 @@
    "effis_ha": 9,
    "perimetro": {
     "clave": "v2|2|8f1b28baa136",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 3.6,
@@ -91843,7 +91843,7 @@
    "effis_ha": 2,
    "perimetro": {
     "clave": "v2|1|20152722254a",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-08T20:26Z",
     "definitivo": false,
     "ha": 5.4,
@@ -92176,7 +92176,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|1|8244ebbc8113",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-22T16:45Z",
     "definitivo": false,
     "ha": 26.5,
@@ -92788,7 +92788,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|7eb524ca4214",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "ha": 53.0,
@@ -93435,7 +93435,7 @@
    "effis_ha": 10,
    "perimetro": {
     "clave": "v2|4|b8358a84d7cb",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": true,
     "ha": 8.0,
@@ -93908,7 +93908,7 @@
    "effis_ha": 6,
    "perimetro": {
     "clave": "v2|2|60005939f80b",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 5.4,
@@ -94108,7 +94108,7 @@
    "effis_ha": 7,
    "perimetro": {
     "clave": "v2|1|d01a96c90d71",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 123.7,
@@ -95405,7 +95405,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|9c2a455a8557",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -95564,16 +95564,22 @@
      "actualizado": "2026-12-17"
     },
     {
+     "id": 871864,
+     "firedate": "2026-12-08T23:00Z",
+     "area_ha": 2,
+     "actualizado": "2026-12-23"
+    },
+    {
      "id": 871819,
      "firedate": "2026-12-09T12:10Z",
      "area_ha": 3,
      "actualizado": "2026-12-17"
     }
    ],
-   "effis_ha": 4,
+   "effis_ha": 6,
    "perimetro": {
     "clave": "v2|1|db9808f5c0d1",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "ha": 1.6,
@@ -95915,7 +95921,7 @@
    "effis_ha": 37,
    "perimetro": {
     "clave": "v2|4|7fc33ed97d40",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 0.0,
@@ -96164,7 +96170,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|f525e4bc4e95",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-13T02:53Z",
     "definitivo": false,
     "ha": 8.4,
@@ -96586,7 +96592,7 @@
    "effis_ha": 12,
    "perimetro": {
     "clave": "v2|2|635f5166b901",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "ha": 8.9,
@@ -96902,7 +96908,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|81aab8b8058b",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 1.4,
@@ -97091,7 +97097,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|2e5d78cb95d1",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-12T11:04Z",
     "definitivo": false,
     "sin_imagen": true
@@ -97638,7 +97644,7 @@
     "provincia": "Loire-Atlantique"
    },
    "lugar_focos": 2,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -97782,7 +97788,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|c915e79f8322",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -97914,7 +97920,7 @@
    "effis_ha": 7,
    "perimetro": {
     "clave": "v2|5|0f6973ec3d4d",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 6.5,
@@ -98213,7 +98219,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|c915e79f8322",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 0.4,
@@ -98607,7 +98613,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|0da41be136f0",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "sin_imagen": true
@@ -98684,7 +98690,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|1|0f6973ec3d4d",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-22T08:53Z",
     "definitivo": false,
     "ha": 2.6,
@@ -98984,7 +98990,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|88d627c5ca1e",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "sin_imagen": true
@@ -99140,12 +99146,12 @@
    },
    "lugar": null,
    "lugar_focos": 8,
-   "estado": "activo",
+   "estado": "reciente",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|65b78150f218",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-22T08:53Z",
     "definitivo": false,
     "sin_imagen": true
@@ -99373,12 +99379,12 @@
     "comunidad": "Grand Est"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|787c67da414e",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T12:23Z",
     "definitivo": false,
     "sin_imagen": true
@@ -99443,7 +99449,7 @@
     "comunidad": "Centre-Val de Loire"
    },
    "lugar_focos": 1,
-   "estado": "reciente",
+   "estado": "inactivo",
    "effis": [],
    "effis_ha": null
   },
@@ -99578,7 +99584,7 @@
    "effis_ha": 48,
    "perimetro": {
     "clave": "v2|5|2b3e593a13e6",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-21T18:57Z",
     "definitivo": false,
     "ha": 0.0,
@@ -99853,7 +99859,7 @@
    "effis_ha": 10,
    "perimetro": {
     "clave": "v2|3|af08b9202450",
-    "revisado": "2026-12-22T16:45Z",
+    "revisado": "2026-12-23T09:58Z",
     "calculado": "2026-12-16T21:43Z",
     "definitivo": false,
     "sin_imagen": true
@@ -100505,7 +100511,133 @@
    "estado": "reciente",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261223-001",
+   "primera": "2026-12-23T01:41Z",
+   "ultima": "2026-12-23T01:41Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 0.7,
+   "frp_total": 0.7,
+   "ha_focos": 14.0,
+   "centro": [
+    4.85241,
+    43.45085
+   ],
+   "bbox": [
+    4.85,
+    43.44922,
+    4.85482,
+    43.45248
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       4.85482,
+       43.44922
+      ],
+      [
+       4.85482,
+       43.45248
+      ],
+      [
+       4.85,
+       43.45248
+      ],
+      [
+       4.85,
+       43.44922
+      ],
+      [
+       4.85482,
+       43.44922
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "comunidad": "Provence-Alpes-Côte d'Azur",
+    "insee": "13039",
+    "municipio": "Fos-sur-Mer",
+    "provincia": "Bouches-du-Rhône"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261223-002",
+   "primera": "2026-12-23T02:23Z",
+   "ultima": "2026-12-23T02:23Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 1.9,
+   "frp_total": 1.9,
+   "ha_focos": 24.5,
+   "centro": [
+    0.55919,
+    44.18602
+   ],
+   "bbox": [
+    0.55562,
+    44.18408,
+    0.56276,
+    44.18796
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0.56276,
+       44.18408
+      ],
+      [
+       0.56276,
+       44.18796
+      ],
+      [
+       0.55562,
+       44.18796
+      ],
+      [
+       0.55562,
+       44.18408
+      ],
+      [
+       0.56276,
+       44.18408
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Brax",
+    "insee": "47040",
+    "provincia": "Lot-et-Garonne",
+    "comunidad": "Nouvelle-Aquitaine"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-22T16:45Z"
+ "actualizado": "2026-12-23T09:58Z"
 }
