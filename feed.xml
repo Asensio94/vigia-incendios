@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Vigía de incendios</title>
+<id>https://asensio94.github.io/vigia-incendios/</id><link href="https://asensio94.github.io/vigia-incendios/"/><link rel="self" href="https://asensio94.github.io/vigia-incendios/feed.xml"/>
+<updated>2026-12-26T16:24:00Z</updated><author><name>Vigía de incendios</name></author>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261222-001</id><title>Incendio en Écija (Sevilla)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261222-001"/><updated>2026-12-26T12:50:00Z</updated>
+<summary>9 focos en 4 pasadas, del 2026-12-22T13:22Z al 2026-12-26T12:50Z (UTC). Píxeles con focos: 100.9 ha. Perímetro estimado: 56.1 ha; frente activo de 1.63 km en la última pasada. Arde sobre: cultivos. Superficie quemada estimada con Sentinel-2: 2.1 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261225-001</id><title>Incendio en La Coruña</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261225-001"/><updated>2026-12-25T03:25:00Z</updated>
+<summary>3 focos en 3 pasadas, del 2026-12-25T01:45Z al 2026-12-25T03:25Z (UTC). Píxeles con focos: 54.8 ha. Perímetro estimado: 22.8 ha; frente activo de 1.17 km en la última pasada. Arde sobre: suelo urbano o industrial.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261225-004</id><title>Incendio en Santiago-Pontones (Jaén)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261225-004"/><updated>2026-12-25T01:47:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-25T01:47Z al 2026-12-25T01:47Z (UTC). Píxeles con focos: 17.9 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Sierras de Cazorla, Segura y Las Villas.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261225-003</id><title>Incendio en Valdemaqueda (Comunidad de Madrid)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261225-003"/><updated>2026-12-25T01:45:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-25T01:45Z al 2026-12-25T01:45Z (UTC). Píxeles con focos: 24.5 ha. Arde sobre: sin datos. Red Natura: ZEPA Encinares del río Alberche y río Cofio, ZEC Cuencas de los ríos Alberche y Cofio. Superficie quemada estimada con Sentinel-2: 0.1 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261224-002</id><title>Incendio en Lucena del Puerto (Huelva)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261224-002"/><updated>2026-12-24T13:27:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-24T12:46Z al 2026-12-24T13:27Z (UTC). Píxeles con focos: 32.2 ha. Perímetro estimado: 9.4 ha; frente activo de 1.26 km en la última pasada. Arde sobre: sin datos. Superficie quemada estimada con Sentinel-2: 0.4 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261224-003</id><title>Incendio en Algemesí (Valencia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261224-003"/><updated>2026-12-24T13:27:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-24T12:46Z al 2026-12-24T13:27Z (UTC). Píxeles con focos: 57.6 ha. Perímetro estimado: 23.1 ha; frente activo de 1.97 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261224-004</id><title>Incendio en Carrión de Calatrava (Ciudad Real)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261224-004"/><updated>2026-12-24T13:27:00Z</updated>
+<summary>3 focos en 2 pasadas, del 2026-12-24T12:46Z al 2026-12-24T13:27Z (UTC). Píxeles con focos: 40.1 ha. Perímetro estimado: 12.8 ha; frente activo de 1.5 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261223-002</id><title>Incendio en Lucainena de las Torres (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261223-002"/><updated>2026-12-23T13:03:00Z</updated>
+<summary>6 focos en 1 pasadas, del 2026-12-23T13:03Z al 2026-12-23T13:03Z (UTC). Píxeles con focos: 49 ha. Perímetro estimado: 11.5 ha; frente activo de 2.4 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261223-001</id><title>Incendio en Villanueva del Río Segura (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261223-001"/><updated>2026-12-23T02:25:00Z</updated>
+<summary>5 focos en 2 pasadas, del 2026-12-23T01:41Z al 2026-12-23T02:25Z (UTC). Píxeles con focos: 87.8 ha. Perímetro estimado: 36.7 ha; frente activo de 4.56 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261220-006</id><title>Incendio en Palos de la Frontera (Huelva)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261220-006"/><updated>2026-12-21T03:04:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-20T02:40Z al 2026-12-21T03:04Z (UTC). Píxeles con focos: 28.6 ha. Perímetro estimado: 7.8 ha; frente activo de 1.09 km en la última pasada. Arde sobre: suelo urbano o industrial.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261220-001</id><title>Incendio en Tabernas (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261220-001"/><updated>2026-12-20T13:01:00Z</updated>
+<summary>8 focos en 1 pasadas, del 2026-12-20T13:01Z al 2026-12-20T13:01Z (UTC). Píxeles con focos: 55.8 ha. Perímetro estimado: 28 ha; frente activo de 2.66 km en la última pasada. Arde sobre: cultivos. Superficie quemada estimada con Sentinel-2: 10.8 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261220-002</id><title>Incendio en Lucainena de las Torres (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261220-002"/><updated>2026-12-20T13:01:00Z</updated>
+<summary>6 focos en 1 pasadas, del 2026-12-20T13:01Z al 2026-12-20T13:01Z (UTC). Píxeles con focos: 42.1 ha. Perímetro estimado: 18.3 ha; frente activo de 2.87 km en la última pasada. Arde sobre: cultivos. Superficie quemada estimada con Sentinel-2: 6.7 ha (provisional), medida con una sola imagen.</summary></entry>
+</feed>
