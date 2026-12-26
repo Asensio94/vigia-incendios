@@ -100948,7 +100948,84 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "FR-IN-20261226-005",
+   "primera": "2026-12-26T13:50Z",
+   "ultima": "2026-12-26T13:50Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 9.7,
+   "frp_total": 9.7,
+   "ha_focos": 41.3,
+   "centro": [
+    3.75519,
+    44.37224
+   ],
+   "bbox": [
+    3.75148,
+    44.36907,
+    3.7589,
+    44.37541
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       3.7589,
+       44.36907
+      ],
+      [
+       3.7589,
+       44.37541
+      ],
+      [
+       3.75148,
+       44.37541
+      ],
+      [
+       3.75148,
+       44.36907
+      ],
+      [
+       3.7589,
+       44.36907
+      ]
+     ]
+    ]
+   },
+   "natura": [
+    {
+     "codigo": "FR9110033",
+     "nombre": "Les Cévennes",
+     "tipo": "ZPS",
+     "ha": 41.1
+    }
+   ],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Pont de Montvert - Sud Mont Lozère",
+    "insee": "48116",
+    "provincia": "Lozère",
+    "comunidad": "Occitanie"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|1|6d09828e3a74",
+    "revisado": "2026-12-26T20:53Z",
+    "calculado": "2026-12-26T20:53Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
   }
  ],
- "actualizado": "2026-12-26T16:24Z"
+ "actualizado": "2026-12-26T20:53Z"
 }
