@@ -419684,7 +419684,400 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null
+  },
+  {
+   "id": "IN-20261227-003",
+   "primera": "2026-12-27T12:31Z",
+   "ultima": "2026-12-27T13:29Z",
+   "n_focos": 4,
+   "n_viirs": 4,
+   "pasadas": 2,
+   "satelites": [
+    "NOAA-20",
+    "NOAA-21"
+   ],
+   "frp_max": 5.0,
+   "frp_total": 13.5,
+   "ha_focos": 43.4,
+   "centro": [
+    -3.10492,
+    37.25602
+   ],
+   "bbox": [
+    -3.10831,
+    37.25113,
+    -3.10153,
+    37.25842
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.10685,
+       37.25113
+      ],
+      [
+       -3.10685,
+       37.25362
+      ],
+      [
+       -3.10831,
+       37.25362
+      ],
+      [
+       -3.10831,
+       37.25842
+      ],
+      [
+       -3.10153,
+       37.25842
+      ],
+      [
+       -3.10153,
+       37.25362
+      ],
+      [
+       -3.10211,
+       37.25362
+      ],
+      [
+       -3.10211,
+       37.25113
+      ],
+      [
+       -3.10685,
+       37.25113
+      ]
+     ]
+    ]
+   },
+   "perimeter_ha": 12.4,
+   "steps": 1,
+   "front_km": 1.47,
+   "front_t": "2026-12-27T12:31Z",
+   "max_growth_ha_h": null,
+   "progression": [
+    {
+     "t": "2026-12-27T12:31Z",
+     "ha": 12.4,
+     "pixels": 4,
+     "frp": 13.5,
+     "front_km": 1.47
+    }
+   ],
+   "perimeter": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -3.10646,
+       37.25571
+      ],
+      [
+       -3.10628,
+       37.25667
+      ],
+      [
+       -3.10545,
+       37.25721
+      ],
+      [
+       -3.10439,
+       37.25721
+      ],
+      [
+       -3.10356,
+       37.25667
+      ],
+      [
+       -3.10336,
+       37.25281
+      ],
+      [
+       -3.10373,
+       37.25219
+      ],
+      [
+       -3.10464,
+       37.25196
+      ],
+      [
+       -3.10544,
+       37.25239
+      ],
+      [
+       -3.10646,
+       37.25571
+      ]
+     ]
+    ]
+   },
+   "front": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -3.10646,
+      37.25571
+     ],
+     [
+      -3.10628,
+      37.25667
+     ],
+     [
+      -3.10545,
+      37.25721
+     ],
+     [
+      -3.10439,
+      37.25721
+     ],
+     [
+      -3.10356,
+      37.25667
+     ],
+     [
+      -3.10336,
+      37.25281
+     ],
+     [
+      -3.10373,
+      37.25219
+     ],
+     [
+      -3.10464,
+      37.25196
+     ],
+     [
+      -3.10544,
+      37.25239
+     ],
+     [
+      -3.10646,
+      37.25571
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Valle del Zalabí",
+    "provincia": "Granada",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 4,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|bec5cbd9d685",
+    "revisado": "2026-12-27T19:46Z",
+    "calculado": "2026-12-27T19:46Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
+  },
+  {
+   "id": "IN-20261227-004",
+   "primera": "2026-12-27T13:29Z",
+   "ultima": "2026-12-27T15:20Z",
+   "n_focos": 4,
+   "n_viirs": 2,
+   "pasadas": 2,
+   "satelites": [
+    "Aqua",
+    "NOAA-20"
+   ],
+   "frp_max": 18.1,
+   "frp_total": 43.4,
+   "ha_focos": 16.3,
+   "centro": [
+    -2.74954,
+    37.006
+   ],
+   "bbox": [
+    -2.75196,
+    37.00428,
+    -2.74712,
+    37.00772
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.74712,
+       37.00428
+      ],
+      [
+       -2.75196,
+       37.00428
+      ],
+      [
+       -2.75196,
+       37.00772
+      ],
+      [
+       -2.74712,
+       37.00772
+      ],
+      [
+       -2.74712,
+       37.00428
+      ]
+     ]
+    ]
+   },
+   "natura": [
+    {
+     "codigo": "ES6140004",
+     "nombre": "Sierra Nevada",
+     "tipo": "ZEC y ZEPA",
+     "ha": 16.3
+    }
+   ],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Canjáyar",
+    "provincia": "Almería",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 4,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|0cbc96856743",
+    "revisado": "2026-12-27T19:46Z",
+    "calculado": "2026-12-27T19:46Z",
+    "definitivo": false,
+    "sin_imagen": true
+   }
+  },
+  {
+   "id": "IN-20261227-005",
+   "primera": "2026-12-27T14:12Z",
+   "ultima": "2026-12-27T14:12Z",
+   "n_focos": 2,
+   "n_viirs": 2,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-21"
+   ],
+   "frp_max": 2.8,
+   "frp_total": 5.5,
+   "ha_focos": 27.3,
+   "centro": [
+    -5.94419,
+    37.03056
+   ],
+   "bbox": [
+    -5.94667,
+    37.02776,
+    -5.94171,
+    37.03336
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -5.94171,
+       37.02776
+      ],
+      [
+       -5.94667,
+       37.02776
+      ],
+      [
+       -5.94667,
+       37.03336
+      ],
+      [
+       -5.94171,
+       37.03336
+      ],
+      [
+       -5.94171,
+       37.02776
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Las Cabezas de San Juan",
+    "provincia": "Sevilla",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 2,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
+  },
+  {
+   "id": "IN-20261227-006",
+   "primera": "2026-12-27T13:29Z",
+   "ultima": "2026-12-27T13:29Z",
+   "n_focos": 1,
+   "n_viirs": 1,
+   "pasadas": 1,
+   "satelites": [
+    "NOAA-20"
+   ],
+   "frp_max": 2.5,
+   "frp_total": 2.5,
+   "ha_focos": 14.4,
+   "centro": [
+    -4.41293,
+    37.82101
+   ],
+   "bbox": [
+    -4.41515,
+    37.81934,
+    -4.41071,
+    37.82268
+   ],
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -4.41071,
+       37.81934
+      ],
+      [
+       -4.41071,
+       37.82268
+      ],
+      [
+       -4.41515,
+       37.82268
+      ],
+      [
+       -4.41515,
+       37.81934
+      ],
+      [
+       -4.41071,
+       37.81934
+      ]
+     ]
+    ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Córdoba",
+    "provincia": "Córdoba",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 1,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null
   }
  ],
- "actualizado": "2026-12-27T14:36Z"
+ "actualizado": "2026-12-27T19:46Z"
 }
