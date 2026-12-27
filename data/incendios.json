@@ -382702,7 +382702,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|c07323802263",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 5.2,
@@ -383476,7 +383476,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|765b786b0705",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": true,
     "ha": 0.0,
@@ -383631,7 +383631,7 @@
    "effis_ha": 9,
    "perimetro": {
     "clave": "v2|6|67ab430ede70",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": true,
     "ha": 17.5,
@@ -384149,7 +384149,7 @@
    "effis_ha": 5,
    "perimetro": {
     "clave": "v2|2|f4d2b042fc3a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": true,
     "ha": 4.4,
@@ -384346,7 +384346,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|4fa0e111daf4",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 2.6,
@@ -384600,7 +384600,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|ab52b372f8f4",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.0,
@@ -384832,7 +384832,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|0e8ad92a5a52",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": true,
     "ha": 0.4,
@@ -385240,10 +385240,10 @@
    ],
    "effis_ha": 6,
    "perimetro": {
-    "clave": "v2|2|d64f922836bd",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-24T17:44Z",
-    "definitivo": false,
+    "clave": "v2|2|cb2817aa39c3",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
+    "definitivo": true,
     "ha": 7.2,
     "severidad": {
      "baja": 2.2,
@@ -385253,7 +385253,8 @@
     "imagenes": [
      "2026-12-09",
      "2026-12-14",
-     "2026-12-24"
+     "2026-12-24",
+     "2026-12-26"
     ],
     "fecha_antes": "2026-11-06",
     "fecha_despues": "2026-12-14",
@@ -385628,7 +385629,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|e31e496443bc",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "ha": 2.8,
@@ -386160,7 +386161,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|f4d2b042fc3a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": true,
     "ha": 9.4,
@@ -386929,7 +386930,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|8ac54db47e3a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-11T03:26Z",
     "definitivo": true,
     "ha": 0.0,
@@ -387179,7 +387180,7 @@
    "effis_ha": 19,
    "perimetro": {
     "clave": "v2|4|6eaca403a843",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": true,
     "ha": 19.8,
@@ -387751,7 +387752,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|53759ea55ced",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": true,
     "ha": 17.9,
@@ -388559,7 +388560,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|90bdf9663509",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": true,
     "ha": 1.1,
@@ -389330,7 +389331,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|bb57dceb10bf",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 0.1,
@@ -389712,7 +389713,7 @@
    "effis_ha": 8,
    "perimetro": {
     "clave": "v2|1|e1654d2d72e9",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-11T20:51Z",
     "definitivo": false,
     "ha": 0.0,
@@ -390034,7 +390035,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|fb1165627308",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": true,
     "ha": 0.8,
@@ -390388,7 +390389,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|820d2526670b",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": true,
     "ha": 4.9,
@@ -390701,7 +390702,7 @@
    "effis_ha": 8,
    "perimetro": {
     "clave": "v2|3|b26617847e13",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-16T01:11Z",
     "definitivo": false,
     "ha": 18.2,
@@ -391577,7 +391578,7 @@
    "effis_ha": 2,
    "perimetro": {
     "clave": "v2|2|65317465b798",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-19T18:25Z",
     "definitivo": true,
     "ha": 2.3,
@@ -391721,7 +391722,7 @@
    "effis_ha": 18,
    "perimetro": {
     "clave": "v2|2|65317465b798",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-19T18:25Z",
     "definitivo": true,
     "ha": 15.7,
@@ -392002,7 +392003,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|a62e6a490c97",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-16T21:43Z",
     "definitivo": true,
     "ha": 0.0,
@@ -392251,7 +392252,7 @@
    "effis_ha": 1,
    "perimetro": {
     "clave": "v2|8|363b40a51e01",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": true,
     "ha": 6.0,
@@ -392567,7 +392568,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|1ffe836a9288",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": true,
     "ha": 0.1,
@@ -392940,7 +392941,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|245183b58ef7",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-13T17:40Z",
     "definitivo": false,
     "ha": 0.5,
@@ -393390,7 +393391,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|63e5307ccabf",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": true,
     "ha": 0.0,
@@ -393766,7 +393767,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|10|8ef8197e316a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.1,
@@ -394208,7 +394209,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|14|34b5f5d1cde2",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": true,
     "ha": 3.3,
@@ -395140,7 +395141,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|17|460c9ef848af",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": true,
     "ha": 0.6,
@@ -396333,7 +396334,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|f03b60a55a50",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": true,
     "ha": 0.0,
@@ -396533,7 +396534,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|33144607fe94",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": true,
     "ha": 0.0,
@@ -396750,7 +396751,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|f7227f534c1e",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.0,
@@ -397024,7 +397025,7 @@
    "effis_ha": 0,
    "perimetro": {
     "clave": "v2|3|cd3ed7f584d0",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 376.5,
@@ -400638,7 +400639,7 @@
    "effis_ha": 8,
    "perimetro": {
     "clave": "v2|1|03004459d274",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": false,
     "ha": 7.4,
@@ -400847,7 +400848,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|992a279ce7e6",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.2,
@@ -401170,7 +401171,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|7|ec8fa5f4ef24",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.0,
@@ -401476,7 +401477,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|3a794ac713f5",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": true,
     "ha": 0.0,
@@ -401682,7 +401683,7 @@
    "effis_ha": 3,
    "perimetro": {
     "clave": "v2|4|8d8288fe9722",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 0.4,
@@ -401936,7 +401937,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|8ef8197e316a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.0,
@@ -402166,7 +402167,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|e3f80d4aa4e7",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-15T05:06Z",
     "definitivo": false,
     "sin_imagen": true
@@ -402374,7 +402375,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|353a6f6e2695",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": true,
     "ha": 0.0,
@@ -402672,7 +402673,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|8dcba9bfc4a8",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 12.8,
@@ -403406,7 +403407,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|4831b8940ac0",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T02:37Z",
     "definitivo": true,
     "ha": 0.0,
@@ -403698,7 +403699,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|8ef8197e316a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 1.0,
@@ -404042,7 +404043,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|671ef166f915",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-18T18:54Z",
     "definitivo": false,
     "ha": 12.6,
@@ -404643,7 +404644,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|601e1f3bd9fd",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T02:37Z",
     "definitivo": true,
     "ha": 0.0,
@@ -404988,9 +404989,9 @@
    ],
    "effis_ha": 4,
    "perimetro": {
-    "clave": "v2|1|4a21b1d5a851",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-26T16:24Z",
+    "clave": "v2|1|d79dfb5c9f36",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
     "ha": 0.0,
     "severidad": {
@@ -405354,10 +405355,10 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|3|e1d0afb455d6",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-26T16:24Z",
-    "definitivo": false,
+    "clave": "v2|3|29f2d42afa17",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
+    "definitivo": true,
     "ha": 0.0,
     "severidad": {
      "baja": 0.0,
@@ -405740,7 +405741,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|bd4f099097d1",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": true,
     "ha": 1.5,
@@ -406114,7 +406115,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|9c8a447ce8dd",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": true,
     "ha": 0.0,
@@ -406414,7 +406415,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|1ffe33f17e4c",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 24.4,
@@ -407048,7 +407049,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|26fd60ccb705",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 5.5,
@@ -407539,11 +407540,113 @@
    ],
    "effis_ha": 11,
    "perimetro": {
-    "clave": "v2|3|140f86ccec02",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-24T17:44Z",
+    "clave": "v2|3|999dce44d0c1",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
-    "sin_imagen": true
+    "ha": 11.2,
+    "severidad": {
+     "baja": 2.5,
+     "moderada": 6.2,
+     "alta": 2.5
+    },
+    "imagenes": [
+     "2026-12-26"
+    ],
+    "fecha_antes": "2026-12-04",
+    "fecha_despues": "2026-12-26",
+    "una_imagen": 1.0,
+    "cobertura": 0.97,
+    "natura": [],
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -6.27085,
+         43.28571
+        ],
+        [
+         -6.27062,
+         43.28534
+        ],
+        [
+         -6.27121,
+         43.2832
+        ],
+        [
+         -6.27197,
+         43.28285
+        ],
+        [
+         -6.27152,
+         43.28176
+        ],
+        [
+         -6.27202,
+         43.28159
+        ],
+        [
+         -6.27232,
+         43.28052
+        ],
+        [
+         -6.27306,
+         43.28054
+        ],
+        [
+         -6.27426,
+         43.28111
+        ],
+        [
+         -6.27417,
+         43.28309
+        ],
+        [
+         -6.27463,
+         43.284
+        ],
+        [
+         -6.27436,
+         43.28453
+        ],
+        [
+         -6.27262,
+         43.28485
+        ],
+        [
+         -6.27209,
+         43.28556
+        ],
+        [
+         -6.27085,
+         43.28571
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -6.26847,
+         43.28385
+        ],
+        [
+         -6.26823,
+         43.28366
+        ],
+        [
+         -6.26848,
+         43.28367
+        ],
+        [
+         -6.26847,
+         43.28385
+        ]
+       ]
+      ]
+     ]
+    }
    },
    "perimeter_ha": 16.8,
    "steps": 1,
@@ -407763,7 +407866,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|e2f144c9847f",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.0,
@@ -407959,7 +408062,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|fb77b70da5bb",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.0,
@@ -408210,7 +408313,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|453dde56e669",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 5.1,
@@ -408464,26 +408567,145 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|2|3068165955a1",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-24T17:44Z",
+    "clave": "v2|2|107f771b40dd",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
-    "ha": 0.0,
+    "ha": 10.7,
     "severidad": {
-     "baja": 0.0,
-     "moderada": 0.0,
-     "alta": 0.0
+     "baja": 1.4,
+     "moderada": 3.5,
+     "alta": 5.8
     },
     "imagenes": [
-     "2026-12-24"
+     "2026-12-24",
+     "2026-12-26"
     ],
     "fecha_antes": "2026-12-14",
-    "fecha_despues": "2026-12-24",
-    "una_imagen": 0.0,
-    "cobertura": 0.0,
-    "nublado": true,
-    "natura": [],
-    "geometry": null
+    "fecha_despues": "2026-12-26",
+    "una_imagen": 1.0,
+    "cobertura": 0.94,
+    "natura": [
+     {
+      "codigo": "ES1130002",
+      "nombre": "Macizo Central",
+      "tipo": "ZEC",
+      "ha": 10.4
+     }
+    ],
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -7.41965,
+         42.1183
+        ],
+        [
+         -7.41941,
+         42.11812
+        ],
+        [
+         -7.41965,
+         42.11812
+        ],
+        [
+         -7.41965,
+         42.1183
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -7.41132,
+         42.12233
+        ],
+        [
+         -7.41036,
+         42.12214
+        ],
+        [
+         -7.40989,
+         42.12141
+        ],
+        [
+         -7.41183,
+         42.12144
+        ],
+        [
+         -7.41132,
+         42.12233
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -7.41554,
+         42.12797
+        ],
+        [
+         -7.41386,
+         42.12741
+        ],
+        [
+         -7.41389,
+         42.12615
+        ],
+        [
+         -7.41245,
+         42.12541
+        ],
+        [
+         -7.41248,
+         42.12451
+        ],
+        [
+         -7.412,
+         42.12414
+        ],
+        [
+         -7.41202,
+         42.1236
+        ],
+        [
+         -7.41251,
+         42.12325
+        ],
+        [
+         -7.41395,
+         42.12345
+        ],
+        [
+         -7.4149,
+         42.12454
+        ],
+        [
+         -7.41633,
+         42.1251
+        ],
+        [
+         -7.41606,
+         42.12618
+        ],
+        [
+         -7.41558,
+         42.12617
+        ],
+        [
+         -7.41533,
+         42.12671
+        ],
+        [
+         -7.41554,
+         42.12797
+        ]
+       ]
+      ]
+     ]
+    }
    }
   },
   {
@@ -408681,9 +408903,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|6e0fc82ab927",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-26T16:24Z",
+    "clave": "v2|1|5fc0ef3d751d",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
     "ha": 0.0,
     "severidad": {
@@ -409153,36 +409375,37 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|11b686d19492",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-24T17:44Z",
+    "clave": "v2|1|d1f28a30fcd0",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
-    "ha": 11.2,
+    "ha": 11.1,
     "severidad": {
-     "baja": 2.2,
+     "baja": 2.0,
      "moderada": 7.3,
-     "alta": 1.8
+     "alta": 1.7
     },
     "imagenes": [
      "2026-12-22",
-     "2026-12-24"
+     "2026-12-24",
+     "2026-12-26"
     ],
     "fecha_antes": "2026-12-14",
-    "fecha_despues": "2026-12-24",
-    "una_imagen": 1.0,
+    "fecha_despues": "2026-12-26",
+    "una_imagen": 0.0,
     "cobertura": 1.0,
     "natura": [
      {
       "codigo": "ES0000376",
       "nombre": "Baixa Limia - Serra do Xurés",
       "tipo": "ZEPA",
-      "ha": 11.3
+      "ha": 11.0
      },
      {
       "codigo": "ES1130001",
       "nombre": "Baixa Limia",
       "tipo": "ZEC",
-      "ha": 11.3
+      "ha": 11.0
      }
     ],
     "geometry": {
@@ -409211,7 +409434,11 @@
        ],
        [
         -8.03344,
-        42.05487
+        42.05469
+       ],
+       [
+        -8.03417,
+        42.05469
        ],
        [
         -8.0344,
@@ -409344,7 +409571,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|a111e0a3633a",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-18T18:54Z",
     "definitivo": false,
     "ha": 0.0,
@@ -409622,7 +409849,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|37c73a52aba3",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-20T18:21Z",
     "definitivo": false,
     "ha": 0.3,
@@ -409905,7 +410132,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|29bb0bba2f86",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 0.0,
@@ -410104,9 +410331,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|3|6e0fc82ab927",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-26T16:24Z",
+    "clave": "v2|3|5fc0ef3d751d",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
     "ha": 6.6,
     "severidad": {
@@ -410553,7 +410780,7 @@
    "effis_ha": 17,
    "perimetro": {
     "clave": "v2|2|51578e774621",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 19.8,
@@ -410938,9 +411165,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|1|c19532992f00",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-24T17:44Z",
+    "clave": "v2|1|bdacd853dc05",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
     "ha": 0.0,
     "severidad": {
@@ -410949,12 +411176,13 @@
      "alta": 0.0
     },
     "imagenes": [
-     "2026-12-24"
+     "2026-12-24",
+     "2026-12-26"
     ],
     "fecha_antes": "2026-11-06",
-    "fecha_despues": "2026-12-24",
+    "fecha_despues": "2026-12-26",
     "una_imagen": 0.0,
-    "cobertura": 0.0,
+    "cobertura": 0.12,
     "nublado": true,
     "natura": [],
     "geometry": null
@@ -411294,7 +411522,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|2|aa21e8892232",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": true,
     "ha": 0.0,
@@ -411981,7 +412209,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|8|f686c29380cb",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 10.8,
@@ -412918,7 +413146,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|f686c29380cb",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "ha": 6.7,
@@ -413756,7 +413984,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|d785e386ebbe",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.0,
@@ -414248,9 +414476,9 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|9|0a919acca1c2",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-26T16:24Z",
+    "clave": "v2|10|0a919acca1c2",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
     "ha": 2.1,
     "severidad": {
@@ -414776,7 +415004,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|5|506011f9c0f7",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T09:58Z",
     "definitivo": false,
     "sin_imagen": true
@@ -415105,7 +415333,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|6|16cefa26cc61",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-23T17:16Z",
     "definitivo": false,
     "sin_imagen": true
@@ -416031,7 +416259,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|1a08a1c7229d",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.4,
@@ -416353,7 +416581,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|4|5ddbf6224c93",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-24T17:44Z",
     "definitivo": false,
     "sin_imagen": true
@@ -416561,7 +416789,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|3|892635e55e32",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.0,
@@ -416926,11 +417154,781 @@
    "effis": [],
    "effis_ha": null,
    "perimetro": {
-    "clave": "v2|3|76a204eebcb9",
-    "revisado": "2026-12-26T16:24Z",
-    "calculado": "2026-12-25T10:30Z",
+    "clave": "v2|3|b3ab12735bb8",
+    "revisado": "2026-12-27T00:47Z",
+    "calculado": "2026-12-27T00:47Z",
     "definitivo": false,
-    "sin_imagen": true
+    "ha": 18.5,
+    "severidad": {
+     "baja": 16.3,
+     "moderada": 1.8,
+     "alta": 0.3
+    },
+    "imagenes": [
+     "2026-12-26"
+    ],
+    "fecha_antes": "2026-12-14",
+    "fecha_despues": "2026-12-26",
+    "una_imagen": 1.0,
+    "cobertura": 0.99,
+    "natura": [],
+    "geometry": {
+     "type": "MultiPolygon",
+     "coordinates": [
+      [
+       [
+        [
+         -8.45288,
+         43.35137
+        ],
+        [
+         -8.45386,
+         43.35155
+        ],
+        [
+         -8.45386,
+         43.35191
+        ],
+        [
+         -8.45288,
+         43.35173
+        ],
+        [
+         -8.45288,
+         43.35137
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.45311,
+         43.35263
+        ],
+        [
+         -8.45262,
+         43.35245
+        ],
+        [
+         -8.45312,
+         43.35245
+        ],
+        [
+         -8.45311,
+         43.35263
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.45361,
+         43.35281
+        ],
+        [
+         -8.45336,
+         43.35263
+        ],
+        [
+         -8.45361,
+         43.35263
+        ],
+        [
+         -8.45361,
+         43.35281
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.4541,
+         43.35281
+        ],
+        [
+         -8.45361,
+         43.35299
+        ],
+        [
+         -8.45361,
+         43.35281
+        ],
+        [
+         -8.4541,
+         43.35281
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.45311,
+         43.35353
+        ],
+        [
+         -8.45261,
+         43.35335
+        ],
+        [
+         -8.45311,
+         43.35335
+        ],
+        [
+         -8.45311,
+         43.35353
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.4526,
+         43.35497
+        ],
+        [
+         -8.45038,
+         43.35496
+        ],
+        [
+         -8.45038,
+         43.3546
+        ],
+        [
+         -8.44964,
+         43.35459
+        ],
+        [
+         -8.44964,
+         43.35495
+        ],
+        [
+         -8.44816,
+         43.35477
+        ],
+        [
+         -8.44915,
+         43.35459
+        ],
+        [
+         -8.44915,
+         43.35387
+        ],
+        [
+         -8.44817,
+         43.35387
+        ],
+        [
+         -8.44817,
+         43.35314
+        ],
+        [
+         -8.44719,
+         43.35314
+        ],
+        [
+         -8.44818,
+         43.35296
+        ],
+        [
+         -8.44818,
+         43.35242
+        ],
+        [
+         -8.44744,
+         43.35242
+        ],
+        [
+         -8.44696,
+         43.35152
+        ],
+        [
+         -8.44844,
+         43.35153
+        ],
+        [
+         -8.44843,
+         43.35189
+        ],
+        [
+         -8.45041,
+         43.3519
+        ],
+        [
+         -8.4509,
+         43.35208
+        ],
+        [
+         -8.45065,
+         43.3528
+        ],
+        [
+         -8.45139,
+         43.3528
+        ],
+        [
+         -8.45139,
+         43.35226
+        ],
+        [
+         -8.45238,
+         43.35226
+        ],
+        [
+         -8.45188,
+         43.35244
+        ],
+        [
+         -8.45187,
+         43.3537
+        ],
+        [
+         -8.45138,
+         43.3537
+        ],
+        [
+         -8.45137,
+         43.35442
+        ],
+        [
+         -8.45286,
+         43.35407
+        ],
+        [
+         -8.45334,
+         43.35479
+        ],
+        [
+         -8.45285,
+         43.35497
+        ],
+        [
+         -8.45284,
+         43.35533
+        ],
+        [
+         -8.4526,
+         43.35497
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.45385,
+         43.35353
+        ],
+        [
+         -8.4536,
+         43.35371
+        ],
+        [
+         -8.4536,
+         43.35353
+        ],
+        [
+         -8.45385,
+         43.35353
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44817,
+         43.35405
+        ],
+        [
+         -8.44792,
+         43.35386
+        ],
+        [
+         -8.44817,
+         43.35387
+        ],
+        [
+         -8.44817,
+         43.35405
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44767,
+         43.35422
+        ],
+        [
+         -8.44743,
+         43.35404
+        ],
+        [
+         -8.44767,
+         43.35404
+        ],
+        [
+         -8.44767,
+         43.35422
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44791,
+         43.35512
+        ],
+        [
+         -8.44717,
+         43.3553
+        ],
+        [
+         -8.44717,
+         43.35512
+        ],
+        [
+         -8.44791,
+         43.35512
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44938,
+         43.35639
+        ],
+        [
+         -8.44963,
+         43.35585
+        ],
+        [
+         -8.4516,
+         43.35586
+        ],
+        [
+         -8.4516,
+         43.35622
+        ],
+        [
+         -8.45111,
+         43.35622
+        ],
+        [
+         -8.4511,
+         43.35676
+        ],
+        [
+         -8.45086,
+         43.35622
+        ],
+        [
+         -8.44938,
+         43.35639
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44689,
+         43.35818
+        ],
+        [
+         -8.4469,
+         43.3571
+        ],
+        [
+         -8.44567,
+         43.35673
+        ],
+        [
+         -8.44641,
+         43.35674
+        ],
+        [
+         -8.44667,
+         43.35566
+        ],
+        [
+         -8.44717,
+         43.35548
+        ],
+        [
+         -8.44716,
+         43.35656
+        ],
+        [
+         -8.44888,
+         43.35747
+        ],
+        [
+         -8.44863,
+         43.35783
+        ],
+        [
+         -8.44813,
+         43.35783
+        ],
+        [
+         -8.44813,
+         43.35837
+        ],
+        [
+         -8.44788,
+         43.35801
+        ],
+        [
+         -8.44689,
+         43.35818
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.45184,
+         43.3573
+        ],
+        [
+         -8.45135,
+         43.3573
+        ],
+        [
+         -8.45135,
+         43.35694
+        ],
+        [
+         -8.45184,
+         43.35694
+        ],
+        [
+         -8.45209,
+         43.35641
+        ],
+        [
+         -8.45233,
+         43.35749
+        ],
+        [
+         -8.45332,
+         43.35731
+        ],
+        [
+         -8.45331,
+         43.35785
+        ],
+        [
+         -8.45208,
+         43.35785
+        ],
+        [
+         -8.45184,
+         43.3573
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44375,
+         43.35132
+        ],
+        [
+         -8.44326,
+         43.35114
+        ],
+        [
+         -8.44375,
+         43.35114
+        ],
+        [
+         -8.44375,
+         43.35132
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44523,
+         43.35151
+        ],
+        [
+         -8.44498,
+         43.35133
+        ],
+        [
+         -8.44523,
+         43.35133
+        ],
+        [
+         -8.44523,
+         43.35151
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44621,
+         43.35187
+        ],
+        [
+         -8.44596,
+         43.35205
+        ],
+        [
+         -8.44596,
+         43.35187
+        ],
+        [
+         -8.44621,
+         43.35187
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44498,
+         43.35151
+        ],
+        [
+         -8.44424,
+         43.35169
+        ],
+        [
+         -8.44448,
+         43.35241
+        ],
+        [
+         -8.44399,
+         43.3524
+        ],
+        [
+         -8.44375,
+         43.3515
+        ],
+        [
+         -8.44498,
+         43.35151
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44324,
+         43.35258
+        ],
+        [
+         -8.443,
+         43.3524
+        ],
+        [
+         -8.44325,
+         43.3524
+        ],
+        [
+         -8.44324,
+         43.35258
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44571,
+         43.35259
+        ],
+        [
+         -8.44694,
+         43.35278
+        ],
+        [
+         -8.44694,
+         43.35296
+        ],
+        [
+         -8.44521,
+         43.35331
+        ],
+        [
+         -8.44571,
+         43.35313
+        ],
+        [
+         -8.44571,
+         43.35259
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44619,
+         43.35404
+        ],
+        [
+         -8.44595,
+         43.35385
+        ],
+        [
+         -8.44619,
+         43.35386
+        ],
+        [
+         -8.44619,
+         43.35404
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44496,
+         43.35367
+        ],
+        [
+         -8.44471,
+         43.35439
+        ],
+        [
+         -8.44446,
+         43.35439
+        ],
+        [
+         -8.44447,
+         43.35367
+        ],
+        [
+         -8.44496,
+         43.35367
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44569,
+         43.35439
+        ],
+        [
+         -8.44569,
+         43.35493
+        ],
+        [
+         -8.44495,
+         43.35493
+        ],
+        [
+         -8.44495,
+         43.35475
+        ],
+        [
+         -8.44544,
+         43.35475
+        ],
+        [
+         -8.44569,
+         43.35439
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44569,
+         43.35493
+        ],
+        [
+         -8.44594,
+         43.35512
+        ],
+        [
+         -8.44569,
+         43.35511
+        ],
+        [
+         -8.44569,
+         43.35493
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44296,
+         43.35618
+        ],
+        [
+         -8.44322,
+         43.3551
+        ],
+        [
+         -8.44149,
+         43.35491
+        ],
+        [
+         -8.44175,
+         43.35437
+        ],
+        [
+         -8.44199,
+         43.35474
+        ],
+        [
+         -8.44372,
+         43.35438
+        ],
+        [
+         -8.44346,
+         43.35564
+        ],
+        [
+         -8.44519,
+         43.35547
+        ],
+        [
+         -8.44494,
+         43.35583
+        ],
+        [
+         -8.44395,
+         43.35583
+        ],
+        [
+         -8.44395,
+         43.35655
+        ],
+        [
+         -8.44296,
+         43.35618
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -8.44593,
+         43.35584
+        ],
+        [
+         -8.44568,
+         43.35565
+        ],
+        [
+         -8.44593,
+         43.35566
+        ],
+        [
+         -8.44593,
+         43.35584
+        ]
+       ]
+      ]
+     ]
+    }
    },
    "perimeter_ha": 22.8,
    "steps": 2,
@@ -417206,7 +418204,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|7c4c17a5fbda",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-26T16:24Z",
     "definitivo": false,
     "ha": 0.1,
@@ -417340,7 +418338,7 @@
    "effis_ha": null,
    "perimetro": {
     "clave": "v2|1|e679a229084f",
-    "revisado": "2026-12-26T16:24Z",
+    "revisado": "2026-12-27T00:47Z",
     "calculado": "2026-12-25T10:30Z",
     "definitivo": false,
     "sin_imagen": true
@@ -417807,6 +418805,13 @@
    "estado": "activo",
    "effis": [],
    "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|fc8ac448e1ab",
+    "revisado": "2026-12-26T20:53Z",
+    "calculado": "2026-12-26T20:53Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 9.8,
    "steps": 1,
    "front_km": 1.23,
@@ -417912,13 +418917,6 @@
       36.39088
      ]
     ]
-   },
-   "perimetro": {
-    "clave": "v2|4|fc8ac448e1ab",
-    "revisado": "2026-12-26T20:53Z",
-    "calculado": "2026-12-26T20:53Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -418160,6 +419158,24 @@
      ]
     ]
    },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Villablanca",
+    "provincia": "Huelva",
+    "comunidad": "Andalucía"
+   },
+   "lugar_focos": 4,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|678935b7e91b",
+    "revisado": "2026-12-26T20:53Z",
+    "calculado": "2026-12-26T20:53Z",
+    "definitivo": false,
+    "sin_imagen": true
+   },
    "perimeter_ha": 11.1,
    "steps": 1,
    "front_km": 1.2,
@@ -418257,24 +419273,6 @@
       37.33103
      ]
     ]
-   },
-   "natura": [],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Villablanca",
-    "provincia": "Huelva",
-    "comunidad": "Andalucía"
-   },
-   "lugar_focos": 4,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|4|678935b7e91b",
-    "revisado": "2026-12-26T20:53Z",
-    "calculado": "2026-12-26T20:53Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -418343,6 +419341,24 @@
       ]
      ]
     ]
+   },
+   "natura": [],
+   "cobertura": {},
+   "lugar": {
+    "municipio": "Benuza",
+    "provincia": "León",
+    "comunidad": "Castilla y León"
+   },
+   "lugar_focos": 4,
+   "estado": "activo",
+   "effis": [],
+   "effis_ha": null,
+   "perimetro": {
+    "clave": "v2|4|ff4d09ffe1a3",
+    "revisado": "2026-12-26T20:53Z",
+    "calculado": "2026-12-26T20:53Z",
+    "definitivo": false,
+    "sin_imagen": true
    },
    "perimeter_ha": 23.9,
    "steps": 1,
@@ -418481,24 +419497,6 @@
       42.30258
      ]
     ]
-   },
-   "natura": [],
-   "cobertura": {},
-   "lugar": {
-    "municipio": "Benuza",
-    "provincia": "León",
-    "comunidad": "Castilla y León"
-   },
-   "lugar_focos": 4,
-   "estado": "activo",
-   "effis": [],
-   "effis_ha": null,
-   "perimetro": {
-    "clave": "v2|4|ff4d09ffe1a3",
-    "revisado": "2026-12-26T20:53Z",
-    "calculado": "2026-12-26T20:53Z",
-    "definitivo": false,
-    "sin_imagen": true
    }
   },
   {
@@ -418564,5 +419562,5 @@
    "effis_ha": null
   }
  ],
- "actualizado": "2026-12-26T20:53Z"
+ "actualizado": "2026-12-27T00:47Z"
 }
