@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Vigía de incendios</title>
+<id>https://asensio94.github.io/vigia-incendios/</id><link href="https://asensio94.github.io/vigia-incendios/"/><link rel="self" href="https://asensio94.github.io/vigia-incendios/feed.xml"/>
+<updated>2027-01-02T13:43:00Z</updated><author><name>Vigía de incendios</name></author>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270102-001</id><title>Incendio en Vélez de Benaudalla (Granada)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270102-001"/><updated>2027-01-02T04:48:00Z</updated>
+<summary>64 focos en 4 pasadas, del 2027-01-02T00:58Z al 2027-01-02T04:48Z (UTC). Píxeles con focos: 365.3 ha. Perímetro estimado: 231.6 ha; frente activo de 4.5 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-008</id><title>Incendio en Hellín (Albacete)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-008"/><updated>2027-01-01T12:38:00Z</updated>
+<summary>2 focos en 1 pasadas, del 2027-01-01T12:38Z al 2027-01-01T12:38Z (UTC). Píxeles con focos: 34.4 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Sierra de Alcaraz y Segura y cañones del Segura y del Mundo.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-003</id><title>Incendio en San Roque (Cádiz)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-003"/><updated>2027-01-01T02:57:00Z</updated>
+<summary>2 focos en 1 pasadas, del 2027-01-01T02:57Z al 2027-01-01T02:57Z (UTC). Píxeles con focos: 21.5 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Los Alcornocales.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-001</id><title>Incendio en Santa Fe (Granada)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-001"/><updated>2027-01-01T02:55:00Z</updated>
+<summary>8 focos en 3 pasadas, del 2027-01-01T01:15Z al 2027-01-01T02:55Z (UTC). Píxeles con focos: 60 ha. Perímetro estimado: 20.6 ha; frente activo de 1.81 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-002</id><title>Incendio en Navas del Rey (Comunidad de Madrid)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-002"/><updated>2027-01-01T02:55:00Z</updated>
+<summary>4 focos en 3 pasadas, del 2027-01-01T01:15Z al 2027-01-01T02:55Z (UTC). Píxeles con focos: 55.2 ha. Perímetro estimado: 20 ha; frente activo de 1.47 km en la última pasada. Arde sobre: sin datos. Red Natura: ZEPA Encinares del río Alberche y río Cofio, ZEC Cuencas de los ríos Alberche y Cofio.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-007</id><title>Incendio en Moraleja (Cáceres)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-007"/><updated>2027-01-01T02:55:00Z</updated>
+<summary>3 focos en 2 pasadas, del 2027-01-01T02:15Z al 2027-01-01T02:55Z (UTC). Píxeles con focos: 37.1 ha. Perímetro estimado: 11.6 ha; frente activo de 1.29 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-004</id><title>Incendio en Castañar de Ibor (Cáceres)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-004"/><updated>2027-01-01T02:15:00Z</updated>
+<summary>2 focos en 2 pasadas, del 2027-01-01T01:15Z al 2027-01-01T02:15Z (UTC). Píxeles con focos: 42.7 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Sierra de las Villuercas y Valle del Guadarranque.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20270101-010</id><title>Incendio en El Hoyo de Pinares (Ávila)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20270101-010"/><updated>2027-01-01T02:15:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2027-01-01T02:15Z al 2027-01-01T02:15Z (UTC). Píxeles con focos: 14.8 ha. Arde sobre: suelo urbano o industrial. Red Natura: ZEC Pinares del Bajo Alberche, ZEPA Pinares del Bajo Alberche - ZEPA.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-002</id><title>Incendio en Tabernas (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-002"/><updated>2026-12-31T12:55:00Z</updated>
+<summary>12 focos en 2 pasadas, del 2026-12-28T13:10Z al 2026-12-31T12:55Z (UTC). Píxeles con focos: 73.6 ha. Perímetro estimado: 37.8 ha; frente activo de 1.04 km en la última pasada. Arde sobre: cultivos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-004</id><title>Incendio en Lucainena de las Torres (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-004"/><updated>2026-12-31T12:55:00Z</updated>
+<summary>12 focos en 2 pasadas, del 2026-12-28T13:10Z al 2026-12-31T12:55Z (UTC). Píxeles con focos: 80.1 ha. Perímetro estimado: 66.7 ha; frente activo de 3.07 km en la última pasada. Arde sobre: cultivos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-002</id><title>Incendio en Puertollano (Ciudad Real)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-002"/><updated>2026-12-30T02:51:00Z</updated>
+<summary>4 focos en 3 pasadas, del 2026-12-29T01:30Z al 2026-12-30T02:51Z (UTC). Píxeles con focos: 63.5 ha. Perímetro estimado: 27.4 ha; frente activo de 1.81 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261230-001</id><title>Incendio en Crémenes (León)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261230-001"/><updated>2026-12-30T02:49:00Z</updated>
+<summary>2 focos en 2 pasadas, del 2026-12-30T01:51Z al 2026-12-30T02:49Z (UTC). Píxeles con focos: 40.3 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Picos de Europa en Castilla y León. Superficie quemada estimada con Sentinel-2: 1 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-004</id><title>Incendio en Alfaro (La Rioja)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-004"/><updated>2026-12-30T01:51:00Z</updated>
+<summary>5 focos en 4 pasadas, del 2026-12-29T11:55Z al 2026-12-30T01:51Z (UTC). Píxeles con focos: 72.2 ha. Perímetro estimado: 28.2 ha; frente activo de 1.09 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-014</id><title>Incendio en Truchas (León)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-014"/><updated>2026-12-29T13:35:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-29T13:35Z al 2026-12-29T13:35Z (UTC). Píxeles con focos: 18.8 ha. Arde sobre: sin datos. Red Natura: ZEPA Montes Aquilanos, ZEC Montes Aquilanos y Sierra de Teleno.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-013</id><title>Incendio en Montoro (Córdoba)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-013"/><updated>2026-12-29T13:33:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-29T13:33Z al 2026-12-29T13:33Z (UTC). Píxeles con focos: 20.5 ha. Arde sobre: sin datos. Red Natura: ZEC Suroeste de La Sierra de Cardeña y Montoro, ZEC y ZEPA Sierra de Cardeña y Montoro. Superficie quemada estimada con Sentinel-2: al menos 1.1 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-010</id><title>Incendio en Yecla (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-010"/><updated>2026-12-29T12:53:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-29T12:53Z al 2026-12-29T12:53Z (UTC). Píxeles con focos: 19.2 ha. Arde sobre: sin datos. Red Natura: ZEC Sierra del Serral.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-012</id><title>Incendio en Morata de Jiloca (Zaragoza)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-012"/><updated>2026-12-29T12:53:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-29T12:53Z al 2026-12-29T12:53Z (UTC). Píxeles con focos: 17.9 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Muelas del Jiloca: El Campo y La Torreta.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-009</id><title>Incendio en Calasparra (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-009"/><updated>2026-12-29T11:53:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-29T11:53Z al 2026-12-29T11:53Z (UTC). Píxeles con focos: 57.7 ha. Arde sobre: sin datos. Red Natura: ZEC Sierras y Vega Alta del Segura y Ríos Alhárabe y Moratalla, ZEPA Sierra del Molino, Embalse del Quípar y Llanos del Cagitán.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261229-001</id><title>Incendio en Lorca (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261229-001"/><updated>2026-12-29T02:10:00Z</updated>
+<summary>3 focos en 2 pasadas, del 2026-12-29T01:30Z al 2026-12-29T02:10Z (UTC). Píxeles con focos: 69.8 ha. Perímetro estimado: 30 ha; frente activo de 2.34 km en la última pasada. Arde sobre: sin datos. Superficie quemada estimada con Sentinel-2: 0.2 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-015</id><title>Incendio en Abadía (Cáceres)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-015"/><updated>2026-12-28T13:54:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-28T13:54Z al 2026-12-28T13:54Z (UTC). Píxeles con focos: 25 ha. Arde sobre: sin datos. Red Natura: ZEC Granadilla.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261226-003</id><title>Incendio en Chiclana de la Frontera (Cádiz)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261226-003"/><updated>2026-12-28T13:10:00Z</updated>
+<summary>6 focos en 3 pasadas, del 2026-12-26T12:50Z al 2026-12-28T13:10Z (UTC). Píxeles con focos: 41.7 ha. Perímetro estimado: 13.5 ha; frente activo de 1.38 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-003</id><title>Incendio en Fuente Álamo de Murcia (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-003"/><updated>2026-12-28T13:10:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-28T12:12Z al 2026-12-28T13:10Z (UTC). Píxeles con focos: 53.3 ha. Perímetro estimado: 18.8 ha; frente activo de 1.72 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-005</id><title>Incendio en Villamanrique (Ciudad Real)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-005"/><updated>2026-12-28T13:10:00Z</updated>
+<summary>3 focos en 2 pasadas, del 2026-12-28T12:12Z al 2026-12-28T13:10Z (UTC). Píxeles con focos: 61.4 ha. Perímetro estimado: 19 ha; frente activo de 2.57 km en la última pasada. Arde sobre: sin datos.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-012</id><title>Incendio en Santo Tomé (Jaén)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-012"/><updated>2026-12-28T13:10:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-28T13:10Z al 2026-12-28T13:10Z (UTC). Píxeles con focos: 14.8 ha. Arde sobre: sin datos. Red Natura: ZEC Río Guadalquivir  Tramo Superior.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261228-009</id><title>Incendio en Calasparra (Región de Murcia)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261228-009"/><updated>2026-12-28T12:12:00Z</updated>
+<summary>1 focos en 1 pasadas, del 2026-12-28T12:12Z al 2026-12-28T12:12Z (UTC). Píxeles con focos: 25.6 ha. Arde sobre: sin datos. Red Natura: ZEPA Sierra del Molino, Embalse del Quípar y Llanos del Cagitán, ZEC Sierras y Vega Alta del Segura y Ríos Alhárabe y Moratalla.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261227-004</id><title>Incendio en Canjáyar (Almería)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261227-004"/><updated>2026-12-27T15:20:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-27T13:29Z al 2026-12-27T15:20Z (UTC). Píxeles con focos: 16.3 ha. Arde sobre: sin datos. Red Natura: ZEC y ZEPA Sierra Nevada. Superficie quemada estimada con Sentinel-2: 3.8 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261227-003</id><title>Incendio en Valle del Zalabí (Granada)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261227-003"/><updated>2026-12-27T13:29:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-27T12:31Z al 2026-12-27T13:29Z (UTC). Píxeles con focos: 43.4 ha. Perímetro estimado: 12.4 ha; frente activo de 1.47 km en la última pasada. Arde sobre: sin datos. Superficie quemada estimada con Sentinel-2: 0.8 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261226-008</id><title>Incendio en Benuza (León)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261226-008"/><updated>2026-12-26T14:31:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-26T13:50Z al 2026-12-26T14:31Z (UTC). Píxeles con focos: 77 ha. Perímetro estimado: 23.9 ha; frente activo de 1.95 km en la última pasada. Arde sobre: sin datos. Superficie quemada estimada con Sentinel-2: al menos 15.8 ha (provisional), medida con una sola imagen.</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261226-007</id><title>Incendio en Villablanca (Huelva)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261226-007"/><updated>2026-12-26T14:29:00Z</updated>
+<summary>4 focos en 2 pasadas, del 2026-12-26T13:48Z al 2026-12-26T14:29Z (UTC). Píxeles con focos: 51.1 ha. Perímetro estimado: 11.1 ha; frente activo de 1.2 km en la última pasada. Arde sobre: sin datos. Superficie quemada estimada con Sentinel-2: 6.9 ha (provisional).</summary></entry>
+<entry><id>https://asensio94.github.io/vigia-incendios/#IN-20261222-001</id><title>Incendio en Écija (Sevilla)</title>
+<link href="https://asensio94.github.io/vigia-incendios/#IN-20261222-001"/><updated>2026-12-26T13:48:00Z</updated>
+<summary>10 focos en 5 pasadas, del 2026-12-22T13:22Z al 2026-12-26T13:48Z (UTC). Píxeles con focos: 104.3 ha. Perímetro estimado: 58.2 ha; frente activo de 1.68 km en la última pasada. Arde sobre: cultivos. Superficie quemada estimada con Sentinel-2: 0.7 ha (provisional).</summary></entry>
+</feed>
